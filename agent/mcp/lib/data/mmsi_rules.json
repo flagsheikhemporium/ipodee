@@ -1,0 +1,213 @@
+{
+ "source": "https://www.itu.int/rec/R-REC-M.585-10-202604-I/en",
+ "source_document": "https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.585-10-202604-I!!MSW-E.docx",
+ "source_title": "Recommendation ITU-R M.585-10 (04/2026), Assignment and use of identities in the maritime mobile service",
+ "version": "M.585-10",
+ "version_status": "Approved 2026-04-16; listed by ITU as 'In force (Main)'. Supersedes M.585-9 (05/2022).",
+ "retrieved": "2026-11-26",
+ "mid_position_convention": "Zero-based [start, end) slice of the 9-digit string, i.e. mmsi[start:end] is the MID. null = format carries no MID.",
+ "general": [
+  "All maritime identities are 9 digits (M.585-10, considering b-d).",
+  "Annex 1 identities (ship, group ship, coast, group coast, SAR aircraft, AtoN, craft associated with a parent ship) are MMSI. Annex 2 identities (handheld VHF DSC/GNSS, AIS-SART, MOB, EPIRB-AIS, AMRD Group B) are 'not necessarily unique and are not MMSI assignments' (considering f).",
+  "In DSC (Rec. ITU-R M.493) the 9-digit identity is sent as a 10-digit address, normally with a 0 appended (recommends 3). AIS uses the 9-digit identity per Rec. ITU-R M.1371 (recommends 4).",
+  "Suggested decoding order to avoid prefix clashes: 000000000, 00, 0, 111, 970/972/974/979, 98, 99, 8, then ship (first digit 2-7)."
+ ],
+ "formats": [
+  {
+   "pattern": "MIDXXXXXX",
+   "prefix": "",
+   "type": "ship station",
+   "mid_position": [
+    0,
+    3
+   ],
+   "reference": "Annex 1, Section 1 §1",
+   "note": "MID = administration with jurisdiction over the ship station (flag). First digit 2-7 for allocated MIDs (201-775)."
+  },
+  {
+   "pattern": "0MIDXXXXX",
+   "prefix": "0",
+   "type": "group ship station call identity",
+   "mid_position": [
+    1,
+    4
+   ],
+   "reference": "Annex 1, Section 1 §4",
+   "note": "Calls several ships at once. MID = territory/area of the administration assigning the group identity; the fleet may include other flags. Note: 0 + MID + five X (not four)."
+  },
+  {
+   "pattern": "00MIDXXXX",
+   "prefix": "00",
+   "type": "coast station (and other land stations: harbour, pilot, AIS base/repeater, system identities)",
+   "mid_position": [
+    2,
+    5
+   ],
+   "reference": "Annex 1, Section 2 §1-4",
+   "note": "Must be on land or an island. Optional sixth-digit scheme: 00MID1XXX coast station, 00MID2XXX port/harbour station, 00MID3XXX pilot station, 00MID4XXX AIS repeater, 00MID5XXX AIS base station (guidance only)."
+  },
+  {
+   "pattern": "00MIDXXXX",
+   "prefix": "00",
+   "type": "group coast station call identity",
+   "mid_position": [
+    2,
+    5
+   ],
+   "reference": "Annex 1, Section 2 §5-6",
+   "note": "Subset of coast station identities. 00MID0000 is reserved as the Group Coast Station Identity addressing all 00MIDXXXX stations of that administration; administrations may add others, e.g. 00MID1111."
+  },
+  {
+   "pattern": "000000000",
+   "prefix": "000000000",
+   "type": "all coast stations identity (VHF)",
+   "mid_position": null,
+   "reference": "Annex 1, Section 2 §8",
+   "note": "Reserved; addresses all VHF 00XXXXXXX coast stations. Not applicable to MF/HF coast stations."
+  },
+  {
+   "pattern": "111MIDXXX",
+   "prefix": "111",
+   "type": "aircraft (SAR and other safety-related communications)",
+   "mid_position": [
+    3,
+    6
+   ],
+   "reference": "Annex 1, Section 3",
+   "note": "999 aircraft per MID. Optional seventh digit: 111MID1XX fixed-wing, 111MID5XX helicopters. 111MID000 reserved as Group Aircraft Identity (all 111MIDXXX of that administration); e.g. 111MID111 may be added."
+  },
+  {
+   "pattern": "99MIDXXXX",
+   "prefix": "99",
+   "type": "AIS aids to navigation (AtoN)",
+   "mid_position": [
+    2,
+    5
+   ],
+   "reference": "Annex 1, Section 4",
+   "note": "Optional sixth digit: 99MID1XXX physical AIS AtoN, 99MID6XXX virtual AIS AtoN, 99MID8XXX mobile AtoN. Seventh digit may be used nationally (area/type). Also used by AMRD Group A identified as mobile AtoN (Annex 2 §5.1)."
+  },
+  {
+   "pattern": "98MIDXXXX",
+   "prefix": "98",
+   "type": "craft associated with a parent ship",
+   "mid_position": [
+    2,
+    5
+   ],
+   "reference": "Annex 1, Section 5",
+   "note": "Lifeboats, life-rafts, rescue boats and other craft of a parent ship, including devices such as EPIRBs carried on them; registered and linked to the parent ship's MMSI. Not for AIS-SART."
+  },
+  {
+   "pattern": "8MIDXXXXX",
+   "prefix": "8",
+   "type": "handheld VHF transceiver with DSC and integral GNSS receiver",
+   "mid_position": [
+    1,
+    4
+   ],
+   "reference": "Annex 2, Section 1",
+   "note": "Not an MMSI assignment. MID = administration assigning the identity. Optional fifth digit for national use. 100 000 identities per MID."
+  },
+  {
+   "pattern": "970XXYYYY",
+   "prefix": "970",
+   "type": "AIS-SART (AIS search and rescue transmitter)",
+   "mid_position": null,
+   "reference": "Annex 2, Section 2 §1",
+   "note": "Freeform identity, no MID. XX = manufacturer ID 01-99 (00 = testing); YYYY = sequence 0000-9999, restarts after 9999 so numbers repeat."
+  },
+  {
+   "pattern": "972XXYYYY",
+   "prefix": "972",
+   "type": "MOB (man overboard) device, AMRD Group A",
+   "mid_position": null,
+   "reference": "Annex 2, Section 2 §2 and §5.1",
+   "note": "Freeform identity, no MID. XX = manufacturer ID 01-99 (00 = testing); YYYY = sequence 0000-9999."
+  },
+  {
+   "pattern": "974XXYYYY",
+   "prefix": "974",
+   "type": "EPIRB-AIS (AIS locating function of an EPIRB)",
+   "mid_position": null,
+   "reference": "Annex 2, Section 2 §3",
+   "note": "Freeform identity, no MID. Identifies the EPIRB's locating function, not the ship's MMSI. XX = manufacturer ID 01-99 (00 = testing); YYYY = sequence 0000-9999."
+  },
+  {
+   "pattern": "979YYYYYY",
+   "prefix": "979",
+   "type": "AMRD Group B (autonomous maritime radio device, AIS-based)",
+   "mid_position": null,
+   "reference": "Annex 2, Section 2 §5.2",
+   "note": "New in recent versions. Y = pseudorandom number set by the manufacturer; duplicates are acceptable. M.585 calls 979 an 'MID' reserved for this use, but it denotes no country. Individual units are identified by extra data per Rec. ITU-R M.2135."
+  },
+  {
+   "pattern": "97TXXMPPYYYY (12 characters)",
+   "prefix": "97",
+   "type": "12-character identity for AIS-SART / MOB / EPIRB-AIS (9-digit identity + MPP supplement)",
+   "mid_position": null,
+   "reference": "Annex 2, Section 2 §4",
+   "note": "T = device type (0 AIS-SART, 2 MOB-AIS, 4 EPIRB-AIS); XX = manufacturer ID; M = alphanumeric supplementary manufacturer ID suffix; PP = alphanumeric supplementary sequence number prefix; YYYY = sequence. Transmitted per Rec. ITU-R M.1371. Not used by AMRD Group B."
+  }
+ ],
+ "suspicious": [
+  {
+   "sign": "Identity is not 9 digits",
+   "detail": "MMSI and other maritime identities have a 9-digit structure.",
+   "sources": [
+    "https://www.itu.int/rec/R-REC-M.585-10-202604-I/en"
+   ]
+  },
+  {
+   "sign": "Ship MMSI does not start with 201-775",
+   "detail": "US Coast Guard NAVCEN: 'Ships transmitting with an MMSI not starting with the digits 201-775 are likely doing so improperly, and may be subject to FCC or USCG enforcement action.'",
+   "sources": [
+    "https://www.navcen.uscg.gov/node/33016"
+   ]
+  },
+  {
+   "sign": "MID not allocated to any country",
+   "detail": "Oceana: a spoofing vessel 'can use a MID that does not match the estimated 290 country codes'. Lloyd's List (21 Aug 2025) reported sanctioned 'shadow fleet' tankers using MID 646, which is unallocated (646 is absent from the ITU table in mid.json).",
+   "sources": [
+    "https://usa.oceana.org/wp-content/uploads/sites/4/2023/07/AIS-Spoofing-Factsheet.pdf",
+    "https://www.lloydslist.com/LL1154597/Shadow-fleet-tankers-experiment-with-stateless-identification-numbers"
+   ]
+  },
+  {
+   "sign": "Nonsensical placeholder sequence such as 123456789",
+   "detail": "Global Fishing Watch lists 'a simple, meaningless sequence such as 123456789' among the most frequent MMSI errors; Oceana cites it as a sign of identity spoofing.",
+   "sources": [
+    "https://globalfishingwatch.org/data/spoofing-one-identity-shared-by-multiple-vessels/",
+    "https://usa.oceana.org/wp-content/uploads/sites/4/2023/07/AIS-Spoofing-Factsheet.pdf"
+   ]
+  },
+  {
+   "sign": "MID followed only by zeros (e.g. 412000000)",
+   "detail": "Global Fishing Watch: MMSIs with the three country digits 'followed by all zeros'; 'many Chinese vessels' broadcast 412000000. Oceana repeats this sign.",
+   "sources": [
+    "https://globalfishingwatch.org/data/spoofing-one-identity-shared-by-multiple-vessels/",
+    "https://usa.oceana.org/wp-content/uploads/sites/4/2023/07/AIS-Spoofing-Factsheet.pdf"
+   ]
+  },
+  {
+   "sign": "Manufacturer default MMSI 1193046",
+   "detail": "Some ACR/Nauticast Class A AIS units transmit default MMSI 1193046 when none was entered or when the memory backup battery has run down. (1193046 is hex 0x123456 and only 7 digits long.)",
+   "sources": [
+    "https://www.navcen.uscg.gov/sites/default/files/pdf/AIS_Bulletins_ACR_NAUTICAST_Te.pdf"
+   ]
+  },
+  {
+   "sign": "Same MMSI broadcast by several vessels at once (needs track data, not just the number)",
+   "detail": "Global Fishing Watch calls this spoofing: one MMSI shows a track that jumps back and forth at impossible speeds, or names and other details conflict over overlapping periods. Oceana describes the same check.",
+   "sources": [
+    "https://globalfishingwatch.org/data/spoofing-one-identity-shared-by-multiple-vessels/",
+    "https://usa.oceana.org/wp-content/uploads/sites/4/2023/07/AIS-Spoofing-Factsheet.pdf"
+   ]
+  }
+ ],
+ "caveats": [
+  "000000000 is NOT simply invalid under M.585-10: it is the reserved VHF 'all coast stations' identity (Annex 1, Section 2 §8). As a ship's own identity it does not fit any format. No reputable source stating it as a common placeholder was found, so it is not listed under 'suspicious'.",
+  "Annex 2 identities (970/972/974/979, 8MIDXXXXX) are not unique by design, so repeats there are not in themselves evidence of spoofing.",
+  "A valid-looking MMSI with an allocated MID can still be spoofed; format checks only catch malformed numbers."
+ ]
+}

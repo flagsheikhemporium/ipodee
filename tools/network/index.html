@@ -1,0 +1,121 @@
+<!-- free signals: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>network: a map of who and what is linked, with a source for every link</title>
+<meta name="description" content="Map the people, organisations, vessels, places, domains, addresses and files in an investigation, and the links between them. Every link carries its source and how sure it is. Runs in your browser.">
+<link rel="stylesheet" href="../_shared/tool.css">
+<link rel="stylesheet" href="network.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">OSINT JOURNO · verification tool</p>
+    <h1>network</h1>
+    <p class="lede">Map the <b>people</b>, <b>organisations</b>, <b>vessels</b>, <b>places</b>, <b>domains</b>, <b>addresses</b> and <b>files</b> in an investigation, and the links between them. Every link carries its <b>source</b> and <b>how sure</b> it is, so the map shows what is known and what is only a lead.</p>
+    <p class="warn"><b>A map of claims, not a finding.</b> It draws only the links you add or accept, and it never infers one. Two entities with the same name are not the same entity until you have checked. A line between two people is not proof of anything.</p>
+    <p class="private"><b>Your map stays on your computer.</b> It is kept in this browser with your case file and sent nowhere. Export a copy to keep it.</p>
+  </header>
+
+  <section class="panel net-bar">
+    <div class="row">
+      <span id="caseName" class="note"></span>
+      <button type="button" class="primary" id="fromCase">Add from this case</button>
+      <button type="button" id="example">Load an example</button>
+      <span class="spacer"></span>
+      <button type="button" id="expJson">Export JSON</button>
+      <button type="button" id="expGraphml">GraphML (Gephi)</button>
+      <button type="button" id="expCsv">CSV</button>
+      <button type="button" id="expPng">PNG</button>
+      <label class="btn-file">Import<input type="file" id="imp" accept=".json,application/json"></label>
+      <button type="button" id="clear" class="danger">Clear the map</button>
+    </div>
+    <p id="status" class="status" role="status"></p>
+  </section>
+
+  <div class="net-grid">
+    <section class="panel net-forms">
+      <form id="nodeForm" autocomplete="off">
+        <h2>Add an entity</h2>
+        <label class="field" for="nType">Kind</label>
+        <select id="nType"></select>
+        <label class="field" for="nLabel">Name</label>
+        <input id="nLabel" type="text" maxlength="200" required placeholder="e.g. Da Yang Hao, Acme Shipping Ltd, example.com">
+        <label class="field" for="nId">Identifier <span class="note" id="nIdHint"></span></label>
+        <input id="nId" type="text" maxlength="300" placeholder="optional">
+        <label class="field" for="nSrc">Source <span class="note">(optional for an entity)</span></label>
+        <input id="nSrc" type="text" maxlength="300" placeholder="Where you saw it: a register, an article, a post">
+        <input id="nHref" type="url" maxlength="2000" placeholder="https://… (optional)">
+        <label class="field" for="nNote">Note</label>
+        <textarea id="nNote" class="short" maxlength="4000" placeholder="optional"></textarea>
+        <button class="primary" type="submit">Add the entity</button>
+      </form>
+      <form id="edgeForm" autocomplete="off">
+        <h2>Add a link</h2>
+        <label class="field" for="eFrom">From</label>
+        <select id="eFrom"></select>
+        <label class="field" for="eRel">Relation</label>
+        <select id="eRel"></select>
+        <label class="field" for="eTo">To</label>
+        <select id="eTo"></select>
+        <label class="field" for="eConf">How sure</label>
+        <select id="eConf"></select>
+        <label class="field" for="eSrc">Source <span class="note">(needed unless the link is unverified)</span></label>
+        <input id="eSrc" type="text" maxlength="300" placeholder="Who says so, and where">
+        <input id="eHref" type="url" maxlength="2000" placeholder="https://… (optional)">
+        <label class="field" for="eDate">Date <span class="note">(optional: 2026, 2026-08 or 2026-08-10)</span></label>
+        <input id="eDate" type="text" maxlength="10" placeholder="YYYY-MM-DD">
+        <label class="field" for="eNote">Note</label>
+        <textarea id="eNote" class="short" maxlength="4000" placeholder="What exactly the source says"></textarea>
+        <button class="primary" type="submit">Add the link</button>
+      </form>
+    </section>
+
+    <section class="panel net-view">
+      <div class="row net-tools">
+        <div id="filters" class="row" role="group" aria-label="Show kinds of entity"></div>
+        <label class="check"><input type="checkbox" id="showUnverified" checked> Show unverified links</label>
+        <button type="button" id="fit">Fit</button>
+      </div>
+      <div id="graph" class="net-graph" aria-label="The network map. The table below lists every link."></div>
+      <p id="empty" class="note net-empty">The map is empty. Add an entity, press <b>Add from this case</b>, or load the example.</p>
+      <div id="inspect" class="net-inspect" hidden></div>
+    </section>
+  </div>
+
+  <section id="out" aria-live="polite">
+    <article class="card">
+      <h2>What the map holds</h2>
+      <p id="summary"></p>
+      <ul id="problems" class="problems"></ul>
+    </article>
+    <article class="card">
+      <h2>Every link</h2>
+      <table id="linkTable" class="fixed-links"><thead><tr><th>From</th><th>Relation</th><th>To</th><th>How sure</th><th>Source</th></tr></thead><tbody></tbody></table>
+    </article>
+  </section>
+
+  <section class="panel about">
+    <h2>How it works</h2>
+    <ul>
+      <li><b>Kinds and relations are fixed</b>, so maps stay readable and comparable: person, organisation, vessel, aircraft, place, event, online account, domain, web page, IP address, file and other indicator, joined by relations such as <i>owns</i>, <i>operates or manages</i>, <i>is based at</i>, <i>was at</i>, <i>resolves to</i> and <i>appears in</i>. A link between kinds a relation doesn't usually join is flagged, not refused.</li>
+      <li><b>Add from this case</b> reads the entries saved in your Gelert case file and proposes what they record: each file with its hash, a vessel on the list with the operator and home port the dataset gives, a position in a photo's metadata (marked unverified), and the indicators in a result. Every proposal names the entry it came from. Email addresses are left out: add a person by hand if it matters.</li>
+      <li>Entities with the same identifier (an IMO number, a hash, a domain) are merged as you add them. Entities that only share a name are not.</li>
+      <li><b>Export JSON</b> writes the format of the <a href="https://github.com/Ghongha007/osint-visuals">osint-visuals</a> network-graph skill, which makes a publishable, source-linked page from it. GraphML and CSV open in Gephi.</li>
+      <li>The map is kept per case, in this browser. Clearing your browsing data deletes it.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Part of <a href="https://github.com/OSINT-JOURNO/gelert">Gelert</a> (MIT). The graph is drawn with <a href="https://github.com/visjs/vis-network">vis-network</a> (MIT or Apache-2.0).</p>
+  </footer>
+</main>
+<script src="vendor/vis-network.min.js"></script>
+<script src="../../core.js"></script>
+<script src="../../store.js"></script>
+<script src="model.js"></script>
+<script src="network.js"></script>
+</body>
+</html>

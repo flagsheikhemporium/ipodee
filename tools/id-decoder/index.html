@@ -1,0 +1,73 @@
+<!-- 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>id-decoder: what a ship or aircraft identifier tells you</title>
+<meta name="description" content="Decode MMSI, IMO, call signs, ICAO hex addresses, aircraft registrations and squawk codes, with official sources and limits. Runs in your browser.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">OSINT JOURNO · verification tool</p>
+    <h1>id-decoder</h1>
+    <p class="lede">Paste a ship or aircraft identifier and see what it tells you, and what it doesn't: the
+      <b>MMSI</b>, <b>IMO number</b>, <b>call sign</b>, <b>ICAO hex address</b>, <b>aircraft registration</b> or
+      <b>squawk code</b>. Every answer cites its source, mostly the official ITU, ICAO and FAA tables, and the limits that
+      go with it.</p>
+    <p class="private"><b>Nothing you type leaves this page.</b> The tables are loaded with the page and every lookup runs
+      in your browser.</p>
+  </header>
+
+  <section class="panel">
+    <form id="form" autocomplete="off">
+      <label class="field" for="q">Identifier</label>
+      <div class="row">
+        <input id="q" name="q" type="text" spellcheck="false" placeholder="e.g. 413212230, 9861342, BQPY, 780A1B, B-18901, 7700">
+        <select id="kind" aria-label="Type of identifier">
+          <option value="">Detect automatically</option>
+          <option value="MMSI">MMSI</option>
+          <option value="IMO">IMO number</option>
+          <option value="CALLSIGN">Call sign</option>
+          <option value="ICAO24">ICAO hex address</option>
+          <option value="NNUMBER">US N-number</option>
+          <option value="REGISTRATION">Aircraft registration</option>
+          <option value="SQUAWK">Squawk code</option>
+        </select>
+        <button class="primary" type="submit">Decode</button>
+      </div>
+    </form>
+    <p class="note">Try:
+      <button type="button" class="ex">413212230</button>
+      <button type="button" class="ex">412000000</button>
+      <button type="button" class="ex">9861342</button>
+      <button type="button" class="ex">BQPY</button>
+      <button type="button" class="ex">780A1B</button>
+      <button type="button" class="ex">N628TS</button>
+      <button type="button" class="ex">B-18901</button>
+      <button type="button" class="ex">VP-BKA</button>
+      <button type="button" class="ex">7700</button></p>
+    <p id="status" class="status" role="status">Loading the tables…</p>
+  </section>
+
+  <section id="results" aria-live="polite"></section>
+
+  <section class="panel about">
+    <h2>Where the answers come from</h2>
+    <ul id="sources"></ul>
+    <p class="note">An identifier shows how a number was formed and which State it was allocated to. It does not prove
+      which ship or aircraft is using it: transponder identities are typed in by hand, copied and spoofed. Check
+      several identifiers together, against official registers.</p>
+  </section>
+
+  <footer>
+    Open source: <a href="https://github.com/Ghongha007/id-decoder">github.com/Ghongha007/id-decoder</a> (code MIT; the
+    tables are facts from the cited ITU, ICAO and FAA publications). Made by
+    <a href="https://huggingface.co/OSINT-JOURNO">OSINT JOURNO</a>.
+  </footer>
+</main>
+<script src="app.bundle.js"></script>
+</body>
+</html>

@@ -1,0 +1,1885 @@
+{
+ "source": "https://www.itu.int/en/ITU-R/terrestrial/fmd/Pages/call_sign_series.aspx",
+ "source_title": "Table of International Call Sign Series (Appendix 42 to the RR) - ITU-R Fixed and Mobile Services Division (online table served from https://www.itu.int/gladapp/Allocation/CallSigns)",
+ "retrieved": "2026-11-26",
+ "note": "Fetched directly from the ITU with curl (generic browser User-Agent). The ITU page embeds the live table from https://www.itu.int/gladapp/Allocation/CallSigns, which lists each allocation as a row of two-character blocks (e.g. 'AAA - AAZ', 'ABA - ABZ', ... 'ALA - ALZ' for one row). Each row was turned into one range from its first to its last block; all blocks within every row were checked to be contiguous. Country names are copied as the online table writes them. Check against the printed text: the resulting 308 distinct ranges match, range for range, Appendix 42 (Rev.WRC-19) in Radio Regulations, Edition of 2024, Vol. 2, pp. 791-797 (downloaded from https://www.itu.int/pub/R-REG-RR-2024, file R-REG-RR-2024-ZPF-E.zip). Only three names differ between the 2024 printed edition and the live table, and the live table's names are used: C2A-C2Z printed 'Nauru (Republic of)', online 'Republic of Naoero'; E4A-E4Z printed 'Palestinian Authority' (footnote 1: 'In response to Resolution 99 (Rev. Dubai, 2018) of the Plenipotentiary Conference. (WRC-23)'), online 'State of Palestine (In accordance with Resolution 99 Rev. Dubai, 2018)'; PJA-PJZ printed as one row 'Netherlands (Kingdom of the) - Curaçao, Sint Maarten (Dutch part), and the Netherlands Caribbean (WRC-19)', online as three rows (Bonaire, Sint Eustatius and Saba / Curaçao / Sint Maarten (Dutch part)), so PJA-PJZ appears three times here. The ITU 'Changes in Allocations since 18/02/2012' page (https://www.itu.int/gladapp/Allocation/RecentChanges) lists only two call-sign changes (E6A-E6Z New Zealand, Niue, 03/08/2012, Operational Bulletin 1011; Z8A-Z8Z South Sudan, 23/02/2012, OB 1000), both already in the table. Independent cross-check: 30 randomly chosen two-character prefixes (random seed 42) compared with the Wikipedia article 'ITU prefix' (https://en.wikipedia.org/wiki/ITU_prefix, wikitext via the MediaWiki API); all 30 agree on the holder. Wikipedia additionally shows BM-BQ and BU-BX as Taiwan; the ITU table allocates all of BAA-BZZ to China (People's Republic of), and only the ITU allocation is recorded here.",
+ "itu_notes": [
+  {
+   "text": "* Series allocated to an international organization.",
+   "applies_to": [
+    "C7A-C7Z World Meteorological Organization",
+    "4UA-4UZ United Nations",
+    "4YA-4YZ International Civil Aviation Organization"
+   ],
+   "source": "RR 2024 Vol. 2, Appendix 42 (Rev.WRC-19), p. 797 (asterisk footnote)"
+  },
+  {
+   "text": "For call sign series beginning with B, F, G, I, K, M, N, R, W and 2, only the first character is required for nationality identification. In the cases of half series (i.e. when the first two characters are allocated to more than one Member State), the first three characters are required for nationality identification. (WRC-03)",
+   "source": "RR 2024 Vol. 1, Article 19, footnote 19.50.1",
+   "half_series_in_table": [
+    "3DA-3DM / 3DN-3DZ",
+    "SSA-SSM / SSN-STZ"
+   ]
+  },
+  {
+   "text": "Between radiocommunication conferences, the Secretary-General is authorized to deal with questions relating to changes in the allocation of series of call signs, on a provisional basis, and subject to confirmation by the following conference (see also No. 19.32).",
+   "source": "RR 2024 Vol. 1, Article 19, No. 19.33"
+  },
+  {
+   "text": "Should the available call sign series in Appendix 42 be exhausted, new call sign series may be allocated according to the principles set out in Resolution 13 (Rev.WRC-97) relating to the formation of call signs and the allocation of new international series.",
+   "source": "RR 2024 Vol. 1, Article 19, No. 19.32"
+  },
+  {
+   "text": "Neither the online table nor Appendix 42 contains a footnote naming unallocated series; the table simply lists allocated series. The 'unlisted_prefixes' field below is DERIVED (not ITU text): every two-character combination of the forms allowed by No. 19.50 (two letters, letter+digit, digit+letter) that does not appear in the table. Absence from the table means 'not allocated in the current table', nothing more. Note that letter+digit combinations under B, F, G, I, K, M, N, R, W (e.g. K1, G4) are unlisted in the table but footnote 19.50.1 says the first character alone identifies nationality for those series.",
+   "source": "derived from the table; see RR No. 19.50 and 19.50.1"
+  }
+ ],
+ "unlisted_prefixes": [
+  "QA",
+  "QB",
+  "QC",
+  "QD",
+  "QE",
+  "QF",
+  "QG",
+  "QH",
+  "QI",
+  "QJ",
+  "QK",
+  "QL",
+  "QM",
+  "QN",
+  "QO",
+  "QP",
+  "QQ",
+  "QR",
+  "QS",
+  "QT",
+  "QU",
+  "QV",
+  "QW",
+  "QX",
+  "QY",
+  "QZ",
+  "YZ",
+  "A0",
+  "A1",
+  "B0",
+  "B1",
+  "B2",
+  "B3",
+  "B4",
+  "B5",
+  "B6",
+  "B7",
+  "B8",
+  "B9",
+  "C0",
+  "C1",
+  "D0",
+  "D1",
+  "E0",
+  "E1",
+  "E8",
+  "E9",
+  "F0",
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F7",
+  "F8",
+  "F9",
+  "G0",
+  "G1",
+  "G2",
+  "G3",
+  "G4",
+  "G5",
+  "G6",
+  "G7",
+  "G8",
+  "G9",
+  "H0",
+  "H1",
+  "H5",
+  "I0",
+  "I1",
+  "I2",
+  "I3",
+  "I4",
+  "I5",
+  "I6",
+  "I7",
+  "I8",
+  "I9",
+  "J0",
+  "J1",
+  "J9",
+  "K0",
+  "K1",
+  "K2",
+  "K3",
+  "K4",
+  "K5",
+  "K6",
+  "K7",
+  "K8",
+  "K9",
+  "L0",
+  "L1",
+  "M0",
+  "M1",
+  "M2",
+  "M3",
+  "M4",
+  "M5",
+  "M6",
+  "M7",
+  "M8",
+  "M9",
+  "N0",
+  "N1",
+  "N2",
+  "N3",
+  "N4",
+  "N5",
+  "N6",
+  "N7",
+  "N8",
+  "N9",
+  "O0",
+  "O1",
+  "O2",
+  "O3",
+  "O4",
+  "O5",
+  "O6",
+  "O7",
+  "O8",
+  "O9",
+  "P0",
+  "P1",
+  "Q0",
+  "Q1",
+  "Q2",
+  "Q3",
+  "Q4",
+  "Q5",
+  "Q6",
+  "Q7",
+  "Q8",
+  "Q9",
+  "R0",
+  "R1",
+  "R2",
+  "R3",
+  "R4",
+  "R5",
+  "R6",
+  "R7",
+  "R8",
+  "R9",
+  "S0",
+  "S1",
+  "S4",
+  "T0",
+  "T1",
+  "T9",
+  "U0",
+  "U1",
+  "U2",
+  "U3",
+  "U4",
+  "U5",
+  "U6",
+  "U7",
+  "U8",
+  "U9",
+  "V0",
+  "V1",
+  "V9",
+  "W0",
+  "W1",
+  "W2",
+  "W3",
+  "W4",
+  "W5",
+  "W6",
+  "W7",
+  "W8",
+  "W9",
+  "X0",
+  "X1",
+  "X2",
+  "X3",
+  "X4",
+  "X5",
+  "X6",
+  "X7",
+  "X8",
+  "X9",
+  "Y0",
+  "Y1",
+  "Z0",
+  "Z1",
+  "Z4",
+  "Z5",
+  "Z6",
+  "Z7",
+  "Z9",
+  "0A",
+  "0B",
+  "0C",
+  "0D",
+  "0E",
+  "0F",
+  "0G",
+  "0H",
+  "0I",
+  "0J",
+  "0K",
+  "0L",
+  "0M",
+  "0N",
+  "0O",
+  "0P",
+  "0Q",
+  "0R",
+  "0S",
+  "0T",
+  "0U",
+  "0V",
+  "0W",
+  "0X",
+  "0Y",
+  "0Z",
+  "1A",
+  "1B",
+  "1C",
+  "1D",
+  "1E",
+  "1F",
+  "1G",
+  "1H",
+  "1I",
+  "1J",
+  "1K",
+  "1L",
+  "1M",
+  "1N",
+  "1O",
+  "1P",
+  "1Q",
+  "1R",
+  "1S",
+  "1T",
+  "1U",
+  "1V",
+  "1W",
+  "1X",
+  "1Y",
+  "1Z",
+  "4N"
+ ],
+ "formation": {
+  "source": "ITU Radio Regulations, Edition of 2024, Vol. 1, Article 19, Section III - Formation of call signs (Nos. 19.45-19.58), pp. 269-270; https://www.itu.int/pub/R-REG-RR-2024",
+  "general": [
+   "No. 19.45: the twenty-six letters of the alphabet, as well as digits in the cases specified, may be used to form call signs; accented letters are excluded.",
+   "No. 19.46-19.48: combinations that might be confused with distress or similar signals, and combinations in Recommendation ITU-R M.1172-0 reserved for abbreviations used in radiocommunication services, shall not be used as call signs.",
+   "No. 19.50: the first two characters shall be two letters, or a letter followed by a digit, or a digit followed by a letter. The first two characters, or in certain cases the first character, constitute the nationality identification (see footnote 19.50.1 in itu_notes)."
+  ],
+  "ship_stations": {
+   "rule": "No. 19.55 (§ 24)",
+   "forms": [
+    "two characters and two letters",
+    "two characters, two letters and one digit (other than the digits 0 or 1)",
+    "two characters (provided that the second is a letter) followed by four digits (other than the digits 0 or 1 in cases where they immediately follow a letter)",
+    "two characters and one letter followed by four digits (other than the digits 0 or 1 in cases where they immediately follow a letter) (WRC-07)"
+   ]
+  },
+  "aircraft_stations": {
+   "rule": "No. 19.58 (§ 25)",
+   "forms": [
+    "two characters and three letters"
+   ]
+  },
+  "ship_survival_craft": {
+   "rule": "No. 19.60 (§ 26)",
+   "forms": [
+    "the call sign of the parent ship followed by two digits (other than the digits 0 or 1 in cases where they immediately follow a letter)"
+   ]
+  },
+  "aircraft_survival_craft": {
+   "rule": "No. 19.64 (§ 28)",
+   "forms": [
+    "the complete call sign of the parent aircraft (see No. 19.58), followed by a single digit other than 0 or 1"
+   ]
+  },
+  "land_and_fixed_stations": {
+   "rule": "No. 19.52 (§ 23)",
+   "forms": [
+    "two characters and one letter",
+    "two characters and one letter followed by not more than three digits (other than the digits 0 and 1 in cases where they immediately follow a letter)"
+   ]
+  },
+  "caveat": "No. 19.31: it is not compulsory to assign international-series call signs to stations identified by maritime mobile service identities or otherwise easily identified. No. 19.28: each Member State may establish its own identification measures for stations used for national defence, though it shall use, as far as possible, call signs recognizable as such and containing the distinctive characters of its nationality."
+ },
+ "series": [
+  {
+   "from": "2AA",
+   "to": "2ZZ",
+   "country": "United Kingdom of Great Britain and Northern Ireland"
+  },
+  {
+   "from": "3AA",
+   "to": "3AZ",
+   "country": "Monaco (Principality of)"
+  },
+  {
+   "from": "3BA",
+   "to": "3BZ",
+   "country": "Mauritius (Republic of)"
+  },
+  {
+   "from": "3CA",
+   "to": "3CZ",
+   "country": "Equatorial Guinea (Republic of)"
+  },
+  {
+   "from": "3DA",
+   "to": "3DM",
+   "country": "Eswatini (Kingdom of)"
+  },
+  {
+   "from": "3DN",
+   "to": "3DZ",
+   "country": "Fiji (Republic of)"
+  },
+  {
+   "from": "3EA",
+   "to": "3FZ",
+   "country": "Panama (Republic of)"
+  },
+  {
+   "from": "3GA",
+   "to": "3GZ",
+   "country": "Chile"
+  },
+  {
+   "from": "3HA",
+   "to": "3UZ",
+   "country": "China (People's Republic of)"
+  },
+  {
+   "from": "3VA",
+   "to": "3VZ",
+   "country": "Tunisia"
+  },
+  {
+   "from": "3WA",
+   "to": "3WZ",
+   "country": "Viet Nam (Socialist Republic of)"
+  },
+  {
+   "from": "3XA",
+   "to": "3XZ",
+   "country": "Guinea (Republic of)"
+  },
+  {
+   "from": "3YA",
+   "to": "3YZ",
+   "country": "Norway"
+  },
+  {
+   "from": "3ZA",
+   "to": "3ZZ",
+   "country": "Poland (Republic of)"
+  },
+  {
+   "from": "4AA",
+   "to": "4CZ",
+   "country": "Mexico"
+  },
+  {
+   "from": "4DA",
+   "to": "4IZ",
+   "country": "Philippines (Republic of the)"
+  },
+  {
+   "from": "4JA",
+   "to": "4KZ",
+   "country": "Azerbaijan (Republic of)"
+  },
+  {
+   "from": "4LA",
+   "to": "4LZ",
+   "country": "Georgia"
+  },
+  {
+   "from": "4MA",
+   "to": "4MZ",
+   "country": "Venezuela (Bolivarian Republic of)"
+  },
+  {
+   "from": "4OA",
+   "to": "4OZ",
+   "country": "Montenegro"
+  },
+  {
+   "from": "4PA",
+   "to": "4SZ",
+   "country": "Sri Lanka (Democratic Socialist Republic of)"
+  },
+  {
+   "from": "4TA",
+   "to": "4TZ",
+   "country": "Peru"
+  },
+  {
+   "from": "4UA",
+   "to": "4UZ",
+   "country": "United Nations",
+   "international_organization": true
+  },
+  {
+   "from": "4VA",
+   "to": "4VZ",
+   "country": "Haiti (Republic of)"
+  },
+  {
+   "from": "4WA",
+   "to": "4WZ",
+   "country": "Timor-Leste (Democratic Republic of)"
+  },
+  {
+   "from": "4XA",
+   "to": "4XZ",
+   "country": "Israel (State of)"
+  },
+  {
+   "from": "4YA",
+   "to": "4YZ",
+   "country": "International Civil Aviation Organization",
+   "international_organization": true
+  },
+  {
+   "from": "4ZA",
+   "to": "4ZZ",
+   "country": "Israel (State of)"
+  },
+  {
+   "from": "5AA",
+   "to": "5AZ",
+   "country": "Libya (State of)"
+  },
+  {
+   "from": "5BA",
+   "to": "5BZ",
+   "country": "Cyprus (Republic of)"
+  },
+  {
+   "from": "5CA",
+   "to": "5GZ",
+   "country": "Morocco (Kingdom of)"
+  },
+  {
+   "from": "5HA",
+   "to": "5IZ",
+   "country": "Tanzania (United Republic of)"
+  },
+  {
+   "from": "5JA",
+   "to": "5KZ",
+   "country": "Colombia (Republic of)"
+  },
+  {
+   "from": "5LA",
+   "to": "5MZ",
+   "country": "Liberia (Republic of)"
+  },
+  {
+   "from": "5NA",
+   "to": "5OZ",
+   "country": "Nigeria (Federal Republic of)"
+  },
+  {
+   "from": "5PA",
+   "to": "5QZ",
+   "country": "Denmark"
+  },
+  {
+   "from": "5RA",
+   "to": "5SZ",
+   "country": "Madagascar (Republic of)"
+  },
+  {
+   "from": "5TA",
+   "to": "5TZ",
+   "country": "Mauritania (Islamic Republic of)"
+  },
+  {
+   "from": "5UA",
+   "to": "5UZ",
+   "country": "Niger (Republic of the)"
+  },
+  {
+   "from": "5VA",
+   "to": "5VZ",
+   "country": "Togolese Republic"
+  },
+  {
+   "from": "5WA",
+   "to": "5WZ",
+   "country": "Samoa (Independent State of)"
+  },
+  {
+   "from": "5XA",
+   "to": "5XZ",
+   "country": "Uganda (Republic of)"
+  },
+  {
+   "from": "5YA",
+   "to": "5ZZ",
+   "country": "Kenya (Republic of)"
+  },
+  {
+   "from": "6AA",
+   "to": "6BZ",
+   "country": "Egypt (Arab Republic of)"
+  },
+  {
+   "from": "6CA",
+   "to": "6CZ",
+   "country": "Syrian Arab Republic"
+  },
+  {
+   "from": "6DA",
+   "to": "6JZ",
+   "country": "Mexico"
+  },
+  {
+   "from": "6KA",
+   "to": "6NZ",
+   "country": "Korea (Republic of)"
+  },
+  {
+   "from": "6OA",
+   "to": "6OZ",
+   "country": "Somalia (Federal Republic of)"
+  },
+  {
+   "from": "6PA",
+   "to": "6SZ",
+   "country": "Pakistan (Islamic Republic of)"
+  },
+  {
+   "from": "6TA",
+   "to": "6UZ",
+   "country": "Sudan (Republic of the)"
+  },
+  {
+   "from": "6VA",
+   "to": "6WZ",
+   "country": "Senegal (Republic of)"
+  },
+  {
+   "from": "6XA",
+   "to": "6XZ",
+   "country": "Madagascar (Republic of)"
+  },
+  {
+   "from": "6YA",
+   "to": "6YZ",
+   "country": "Jamaica"
+  },
+  {
+   "from": "6ZA",
+   "to": "6ZZ",
+   "country": "Liberia (Republic of)"
+  },
+  {
+   "from": "7AA",
+   "to": "7IZ",
+   "country": "Indonesia (Republic of)"
+  },
+  {
+   "from": "7JA",
+   "to": "7NZ",
+   "country": "Japan"
+  },
+  {
+   "from": "7OA",
+   "to": "7OZ",
+   "country": "Yemen (Republic of)"
+  },
+  {
+   "from": "7PA",
+   "to": "7PZ",
+   "country": "Lesotho (Kingdom of)"
+  },
+  {
+   "from": "7QA",
+   "to": "7QZ",
+   "country": "Malawi"
+  },
+  {
+   "from": "7RA",
+   "to": "7RZ",
+   "country": "Algeria (People's Democratic Republic of)"
+  },
+  {
+   "from": "7SA",
+   "to": "7SZ",
+   "country": "Sweden"
+  },
+  {
+   "from": "7TA",
+   "to": "7YZ",
+   "country": "Algeria (People's Democratic Republic of)"
+  },
+  {
+   "from": "7ZA",
+   "to": "7ZZ",
+   "country": "Saudi Arabia (Kingdom of)"
+  },
+  {
+   "from": "8AA",
+   "to": "8IZ",
+   "country": "Indonesia (Republic of)"
+  },
+  {
+   "from": "8JA",
+   "to": "8NZ",
+   "country": "Japan"
+  },
+  {
+   "from": "8OA",
+   "to": "8OZ",
+   "country": "Botswana (Republic of)"
+  },
+  {
+   "from": "8PA",
+   "to": "8PZ",
+   "country": "Barbados"
+  },
+  {
+   "from": "8QA",
+   "to": "8QZ",
+   "country": "Maldives (Republic of)"
+  },
+  {
+   "from": "8RA",
+   "to": "8RZ",
+   "country": "Guyana"
+  },
+  {
+   "from": "8SA",
+   "to": "8SZ",
+   "country": "Sweden"
+  },
+  {
+   "from": "8TA",
+   "to": "8YZ",
+   "country": "India (Republic of)"
+  },
+  {
+   "from": "8ZA",
+   "to": "8ZZ",
+   "country": "Saudi Arabia (Kingdom of)"
+  },
+  {
+   "from": "9AA",
+   "to": "9AZ",
+   "country": "Croatia (Republic of)"
+  },
+  {
+   "from": "9BA",
+   "to": "9DZ",
+   "country": "Iran (Islamic Republic of)"
+  },
+  {
+   "from": "9EA",
+   "to": "9FZ",
+   "country": "Ethiopia (Federal Democratic Republic of)"
+  },
+  {
+   "from": "9GA",
+   "to": "9GZ",
+   "country": "Ghana"
+  },
+  {
+   "from": "9HA",
+   "to": "9HZ",
+   "country": "Malta"
+  },
+  {
+   "from": "9IA",
+   "to": "9JZ",
+   "country": "Zambia (Republic of)"
+  },
+  {
+   "from": "9KA",
+   "to": "9KZ",
+   "country": "Kuwait (State of)"
+  },
+  {
+   "from": "9LA",
+   "to": "9LZ",
+   "country": "Sierra Leone"
+  },
+  {
+   "from": "9MA",
+   "to": "9MZ",
+   "country": "Malaysia"
+  },
+  {
+   "from": "9NA",
+   "to": "9NZ",
+   "country": "Nepal (Federal Democratic Republic of)"
+  },
+  {
+   "from": "9OA",
+   "to": "9TZ",
+   "country": "Democratic Republic of the Congo"
+  },
+  {
+   "from": "9UA",
+   "to": "9UZ",
+   "country": "Burundi (Republic of)"
+  },
+  {
+   "from": "9VA",
+   "to": "9VZ",
+   "country": "Singapore (Republic of)"
+  },
+  {
+   "from": "9WA",
+   "to": "9WZ",
+   "country": "Malaysia"
+  },
+  {
+   "from": "9XA",
+   "to": "9XZ",
+   "country": "Rwanda (Republic of)"
+  },
+  {
+   "from": "9YA",
+   "to": "9ZZ",
+   "country": "Trinidad and Tobago"
+  },
+  {
+   "from": "A2A",
+   "to": "A2Z",
+   "country": "Botswana (Republic of)"
+  },
+  {
+   "from": "A3A",
+   "to": "A3Z",
+   "country": "Tonga (Kingdom of)"
+  },
+  {
+   "from": "A4A",
+   "to": "A4Z",
+   "country": "Oman (Sultanate of)"
+  },
+  {
+   "from": "A5A",
+   "to": "A5Z",
+   "country": "Bhutan (Kingdom of)"
+  },
+  {
+   "from": "A6A",
+   "to": "A6Z",
+   "country": "United Arab Emirates"
+  },
+  {
+   "from": "A7A",
+   "to": "A7Z",
+   "country": "Qatar (State of)"
+  },
+  {
+   "from": "A8A",
+   "to": "A8Z",
+   "country": "Liberia (Republic of)"
+  },
+  {
+   "from": "A9A",
+   "to": "A9Z",
+   "country": "Bahrain (Kingdom of)"
+  },
+  {
+   "from": "AAA",
+   "to": "ALZ",
+   "country": "United States of America"
+  },
+  {
+   "from": "AMA",
+   "to": "AOZ",
+   "country": "Spain"
+  },
+  {
+   "from": "APA",
+   "to": "ASZ",
+   "country": "Pakistan (Islamic Republic of)"
+  },
+  {
+   "from": "ATA",
+   "to": "AWZ",
+   "country": "India (Republic of)"
+  },
+  {
+   "from": "AXA",
+   "to": "AXZ",
+   "country": "Australia"
+  },
+  {
+   "from": "AYA",
+   "to": "AZZ",
+   "country": "Argentine Republic"
+  },
+  {
+   "from": "BAA",
+   "to": "BZZ",
+   "country": "China (People's Republic of)"
+  },
+  {
+   "from": "C2A",
+   "to": "C2Z",
+   "country": "Republic of Naoero"
+  },
+  {
+   "from": "C3A",
+   "to": "C3Z",
+   "country": "Andorra (Principality of)"
+  },
+  {
+   "from": "C4A",
+   "to": "C4Z",
+   "country": "Cyprus (Republic of)"
+  },
+  {
+   "from": "C5A",
+   "to": "C5Z",
+   "country": "Gambia (Republic of the)"
+  },
+  {
+   "from": "C6A",
+   "to": "C6Z",
+   "country": "Bahamas (Commonwealth of the)"
+  },
+  {
+   "from": "C7A",
+   "to": "C7Z",
+   "country": "World Meteorological Organization",
+   "international_organization": true
+  },
+  {
+   "from": "C8A",
+   "to": "C9Z",
+   "country": "Mozambique (Republic of)"
+  },
+  {
+   "from": "CAA",
+   "to": "CEZ",
+   "country": "Chile"
+  },
+  {
+   "from": "CFA",
+   "to": "CKZ",
+   "country": "Canada"
+  },
+  {
+   "from": "CLA",
+   "to": "CMZ",
+   "country": "Cuba"
+  },
+  {
+   "from": "CNA",
+   "to": "CNZ",
+   "country": "Morocco (Kingdom of)"
+  },
+  {
+   "from": "COA",
+   "to": "COZ",
+   "country": "Cuba"
+  },
+  {
+   "from": "CPA",
+   "to": "CPZ",
+   "country": "Bolivia (Plurinational State of)"
+  },
+  {
+   "from": "CQA",
+   "to": "CUZ",
+   "country": "Portugal"
+  },
+  {
+   "from": "CVA",
+   "to": "CXZ",
+   "country": "Uruguay (Eastern Republic of)"
+  },
+  {
+   "from": "CYA",
+   "to": "CZZ",
+   "country": "Canada"
+  },
+  {
+   "from": "D2A",
+   "to": "D3Z",
+   "country": "Angola (Republic of)"
+  },
+  {
+   "from": "D4A",
+   "to": "D4Z",
+   "country": "Cabo Verde (Republic of)"
+  },
+  {
+   "from": "D5A",
+   "to": "D5Z",
+   "country": "Liberia (Republic of)"
+  },
+  {
+   "from": "D6A",
+   "to": "D6Z",
+   "country": "Comoros (Union of the)"
+  },
+  {
+   "from": "D7A",
+   "to": "D9Z",
+   "country": "Korea (Republic of)"
+  },
+  {
+   "from": "DAA",
+   "to": "DRZ",
+   "country": "Germany (Federal Republic of)"
+  },
+  {
+   "from": "DSA",
+   "to": "DTZ",
+   "country": "Korea (Republic of)"
+  },
+  {
+   "from": "DUA",
+   "to": "DZZ",
+   "country": "Philippines (Republic of the)"
+  },
+  {
+   "from": "E2A",
+   "to": "E2Z",
+   "country": "Thailand"
+  },
+  {
+   "from": "E3A",
+   "to": "E3Z",
+   "country": "Eritrea"
+  },
+  {
+   "from": "E4A",
+   "to": "E4Z",
+   "country": "State of Palestine (In accordance with Resolution 99 Rev. Dubai, 2018)"
+  },
+  {
+   "from": "E5A",
+   "to": "E5Z",
+   "country": "New Zealand - Cook Islands"
+  },
+  {
+   "from": "E6A",
+   "to": "E6Z",
+   "country": "New Zealand - Niue"
+  },
+  {
+   "from": "E7A",
+   "to": "E7Z",
+   "country": "Bosnia and Herzegovina"
+  },
+  {
+   "from": "EAA",
+   "to": "EHZ",
+   "country": "Spain"
+  },
+  {
+   "from": "EIA",
+   "to": "EJZ",
+   "country": "Ireland"
+  },
+  {
+   "from": "EKA",
+   "to": "EKZ",
+   "country": "Armenia (Republic of)"
+  },
+  {
+   "from": "ELA",
+   "to": "ELZ",
+   "country": "Liberia (Republic of)"
+  },
+  {
+   "from": "EMA",
+   "to": "EOZ",
+   "country": "Ukraine"
+  },
+  {
+   "from": "EPA",
+   "to": "EQZ",
+   "country": "Iran (Islamic Republic of)"
+  },
+  {
+   "from": "ERA",
+   "to": "ERZ",
+   "country": "Moldova (Republic of)"
+  },
+  {
+   "from": "ESA",
+   "to": "ESZ",
+   "country": "Estonia (Republic of)"
+  },
+  {
+   "from": "ETA",
+   "to": "ETZ",
+   "country": "Ethiopia (Federal Democratic Republic of)"
+  },
+  {
+   "from": "EUA",
+   "to": "EWZ",
+   "country": "Belarus (Republic of)"
+  },
+  {
+   "from": "EXA",
+   "to": "EXZ",
+   "country": "Kyrgyz Republic"
+  },
+  {
+   "from": "EYA",
+   "to": "EYZ",
+   "country": "Tajikistan (Republic of)"
+  },
+  {
+   "from": "EZA",
+   "to": "EZZ",
+   "country": "Turkmenistan"
+  },
+  {
+   "from": "FAA",
+   "to": "FZZ",
+   "country": "France"
+  },
+  {
+   "from": "GAA",
+   "to": "GZZ",
+   "country": "United Kingdom of Great Britain and Northern Ireland"
+  },
+  {
+   "from": "H2A",
+   "to": "H2Z",
+   "country": "Cyprus (Republic of)"
+  },
+  {
+   "from": "H3A",
+   "to": "H3Z",
+   "country": "Panama (Republic of)"
+  },
+  {
+   "from": "H4A",
+   "to": "H4Z",
+   "country": "Solomon Islands"
+  },
+  {
+   "from": "H6A",
+   "to": "H7Z",
+   "country": "Nicaragua"
+  },
+  {
+   "from": "H8A",
+   "to": "H9Z",
+   "country": "Panama (Republic of)"
+  },
+  {
+   "from": "HAA",
+   "to": "HAZ",
+   "country": "Hungary"
+  },
+  {
+   "from": "HBA",
+   "to": "HBZ",
+   "country": "Switzerland (Confederation of)"
+  },
+  {
+   "from": "HCA",
+   "to": "HDZ",
+   "country": "Ecuador"
+  },
+  {
+   "from": "HEA",
+   "to": "HEZ",
+   "country": "Switzerland (Confederation of)"
+  },
+  {
+   "from": "HFA",
+   "to": "HFZ",
+   "country": "Poland (Republic of)"
+  },
+  {
+   "from": "HGA",
+   "to": "HGZ",
+   "country": "Hungary"
+  },
+  {
+   "from": "HHA",
+   "to": "HHZ",
+   "country": "Haiti (Republic of)"
+  },
+  {
+   "from": "HIA",
+   "to": "HIZ",
+   "country": "Dominican Republic"
+  },
+  {
+   "from": "HJA",
+   "to": "HKZ",
+   "country": "Colombia (Republic of)"
+  },
+  {
+   "from": "HLA",
+   "to": "HLZ",
+   "country": "Korea (Republic of)"
+  },
+  {
+   "from": "HMA",
+   "to": "HMZ",
+   "country": "Democratic People's Republic of Korea"
+  },
+  {
+   "from": "HNA",
+   "to": "HNZ",
+   "country": "Iraq (Republic of)"
+  },
+  {
+   "from": "HOA",
+   "to": "HPZ",
+   "country": "Panama (Republic of)"
+  },
+  {
+   "from": "HQA",
+   "to": "HRZ",
+   "country": "Honduras (Republic of)"
+  },
+  {
+   "from": "HSA",
+   "to": "HSZ",
+   "country": "Thailand"
+  },
+  {
+   "from": "HTA",
+   "to": "HTZ",
+   "country": "Nicaragua"
+  },
+  {
+   "from": "HUA",
+   "to": "HUZ",
+   "country": "El Salvador (Republic of)"
+  },
+  {
+   "from": "HVA",
+   "to": "HVZ",
+   "country": "Vatican City State"
+  },
+  {
+   "from": "HWA",
+   "to": "HYZ",
+   "country": "France"
+  },
+  {
+   "from": "HZA",
+   "to": "HZZ",
+   "country": "Saudi Arabia (Kingdom of)"
+  },
+  {
+   "from": "IAA",
+   "to": "IZZ",
+   "country": "Italy"
+  },
+  {
+   "from": "J2A",
+   "to": "J2Z",
+   "country": "Djibouti (Republic of)"
+  },
+  {
+   "from": "J3A",
+   "to": "J3Z",
+   "country": "Grenada"
+  },
+  {
+   "from": "J4A",
+   "to": "J4Z",
+   "country": "Greece"
+  },
+  {
+   "from": "J5A",
+   "to": "J5Z",
+   "country": "Guinea-Bissau (Republic of)"
+  },
+  {
+   "from": "J6A",
+   "to": "J6Z",
+   "country": "Saint Lucia"
+  },
+  {
+   "from": "J7A",
+   "to": "J7Z",
+   "country": "Dominica (Commonwealth of)"
+  },
+  {
+   "from": "J8A",
+   "to": "J8Z",
+   "country": "Saint Vincent and the Grenadines"
+  },
+  {
+   "from": "JAA",
+   "to": "JSZ",
+   "country": "Japan"
+  },
+  {
+   "from": "JTA",
+   "to": "JVZ",
+   "country": "Mongolia"
+  },
+  {
+   "from": "JWA",
+   "to": "JXZ",
+   "country": "Norway"
+  },
+  {
+   "from": "JYA",
+   "to": "JYZ",
+   "country": "Jordan (Hashemite Kingdom of)"
+  },
+  {
+   "from": "JZA",
+   "to": "JZZ",
+   "country": "Indonesia (Republic of)"
+  },
+  {
+   "from": "KAA",
+   "to": "KZZ",
+   "country": "United States of America"
+  },
+  {
+   "from": "L2A",
+   "to": "L9Z",
+   "country": "Argentine Republic"
+  },
+  {
+   "from": "LAA",
+   "to": "LNZ",
+   "country": "Norway"
+  },
+  {
+   "from": "LOA",
+   "to": "LWZ",
+   "country": "Argentine Republic"
+  },
+  {
+   "from": "LXA",
+   "to": "LXZ",
+   "country": "Luxembourg"
+  },
+  {
+   "from": "LYA",
+   "to": "LYZ",
+   "country": "Lithuania (Republic of)"
+  },
+  {
+   "from": "LZA",
+   "to": "LZZ",
+   "country": "Bulgaria (Republic of)"
+  },
+  {
+   "from": "MAA",
+   "to": "MZZ",
+   "country": "United Kingdom of Great Britain and Northern Ireland"
+  },
+  {
+   "from": "NAA",
+   "to": "NZZ",
+   "country": "United States of America"
+  },
+  {
+   "from": "OAA",
+   "to": "OCZ",
+   "country": "Peru"
+  },
+  {
+   "from": "ODA",
+   "to": "ODZ",
+   "country": "Lebanon"
+  },
+  {
+   "from": "OEA",
+   "to": "OEZ",
+   "country": "Austria"
+  },
+  {
+   "from": "OFA",
+   "to": "OJZ",
+   "country": "Finland"
+  },
+  {
+   "from": "OKA",
+   "to": "OLZ",
+   "country": "Czech Republic"
+  },
+  {
+   "from": "OMA",
+   "to": "OMZ",
+   "country": "Slovak Republic"
+  },
+  {
+   "from": "ONA",
+   "to": "OTZ",
+   "country": "Belgium"
+  },
+  {
+   "from": "OUA",
+   "to": "OZZ",
+   "country": "Denmark"
+  },
+  {
+   "from": "P2A",
+   "to": "P2Z",
+   "country": "Papua New Guinea"
+  },
+  {
+   "from": "P3A",
+   "to": "P3Z",
+   "country": "Cyprus (Republic of)"
+  },
+  {
+   "from": "P4A",
+   "to": "P4Z",
+   "country": "Netherlands (Kingdom of the) - Aruba"
+  },
+  {
+   "from": "P5A",
+   "to": "P9Z",
+   "country": "Democratic People's Republic of Korea"
+  },
+  {
+   "from": "PAA",
+   "to": "PIZ",
+   "country": "Netherlands (Kingdom of the)"
+  },
+  {
+   "from": "PJA",
+   "to": "PJZ",
+   "country": "Netherlands (Kingdom of the) - Bonaire, Sint Eustatius and Saba"
+  },
+  {
+   "from": "PJA",
+   "to": "PJZ",
+   "country": "Netherlands (Kingdom of the) - Curaçao"
+  },
+  {
+   "from": "PJA",
+   "to": "PJZ",
+   "country": "Netherlands (Kingdom of the) - Sint Maarten (Dutch part)"
+  },
+  {
+   "from": "PKA",
+   "to": "POZ",
+   "country": "Indonesia (Republic of)"
+  },
+  {
+   "from": "PPA",
+   "to": "PYZ",
+   "country": "Brazil (Federative Republic of)"
+  },
+  {
+   "from": "PZA",
+   "to": "PZZ",
+   "country": "Suriname (Republic of)"
+  },
+  {
+   "from": "RAA",
+   "to": "RZZ",
+   "country": "Russian Federation"
+  },
+  {
+   "from": "S2A",
+   "to": "S3Z",
+   "country": "Bangladesh (People's Republic of)"
+  },
+  {
+   "from": "S5A",
+   "to": "S5Z",
+   "country": "Slovenia (Republic of)"
+  },
+  {
+   "from": "S6A",
+   "to": "S6Z",
+   "country": "Singapore (Republic of)"
+  },
+  {
+   "from": "S7A",
+   "to": "S7Z",
+   "country": "Seychelles (Republic of)"
+  },
+  {
+   "from": "S8A",
+   "to": "S8Z",
+   "country": "South Africa (Republic of)"
+  },
+  {
+   "from": "S9A",
+   "to": "S9Z",
+   "country": "Sao Tome and Principe (Democratic Republic of)"
+  },
+  {
+   "from": "SAA",
+   "to": "SMZ",
+   "country": "Sweden"
+  },
+  {
+   "from": "SNA",
+   "to": "SRZ",
+   "country": "Poland (Republic of)"
+  },
+  {
+   "from": "SSA",
+   "to": "SSM",
+   "country": "Egypt (Arab Republic of)"
+  },
+  {
+   "from": "SSN",
+   "to": "STZ",
+   "country": "Sudan (Republic of the)"
+  },
+  {
+   "from": "SUA",
+   "to": "SUZ",
+   "country": "Egypt (Arab Republic of)"
+  },
+  {
+   "from": "SVA",
+   "to": "SZZ",
+   "country": "Greece"
+  },
+  {
+   "from": "T2A",
+   "to": "T2Z",
+   "country": "Tuvalu"
+  },
+  {
+   "from": "T3A",
+   "to": "T3Z",
+   "country": "Kiribati (Republic of)"
+  },
+  {
+   "from": "T4A",
+   "to": "T4Z",
+   "country": "Cuba"
+  },
+  {
+   "from": "T5A",
+   "to": "T5Z",
+   "country": "Somalia (Federal Republic of)"
+  },
+  {
+   "from": "T6A",
+   "to": "T6Z",
+   "country": "Afghanistan"
+  },
+  {
+   "from": "T7A",
+   "to": "T7Z",
+   "country": "San Marino (Republic of)"
+  },
+  {
+   "from": "T8A",
+   "to": "T8Z",
+   "country": "Palau (Republic of)"
+  },
+  {
+   "from": "TAA",
+   "to": "TCZ",
+   "country": "Republic of Türkiye"
+  },
+  {
+   "from": "TDA",
+   "to": "TDZ",
+   "country": "Guatemala (Republic of)"
+  },
+  {
+   "from": "TEA",
+   "to": "TEZ",
+   "country": "Costa Rica"
+  },
+  {
+   "from": "TFA",
+   "to": "TFZ",
+   "country": "Iceland"
+  },
+  {
+   "from": "TGA",
+   "to": "TGZ",
+   "country": "Guatemala (Republic of)"
+  },
+  {
+   "from": "THA",
+   "to": "THZ",
+   "country": "France"
+  },
+  {
+   "from": "TIA",
+   "to": "TIZ",
+   "country": "Costa Rica"
+  },
+  {
+   "from": "TJA",
+   "to": "TJZ",
+   "country": "Cameroon (Republic of)"
+  },
+  {
+   "from": "TKA",
+   "to": "TKZ",
+   "country": "France"
+  },
+  {
+   "from": "TLA",
+   "to": "TLZ",
+   "country": "Central African Republic"
+  },
+  {
+   "from": "TMA",
+   "to": "TMZ",
+   "country": "France"
+  },
+  {
+   "from": "TNA",
+   "to": "TNZ",
+   "country": "Congo (Republic of the)"
+  },
+  {
+   "from": "TOA",
+   "to": "TQZ",
+   "country": "France"
+  },
+  {
+   "from": "TRA",
+   "to": "TRZ",
+   "country": "Gabonese Republic"
+  },
+  {
+   "from": "TSA",
+   "to": "TSZ",
+   "country": "Tunisia"
+  },
+  {
+   "from": "TTA",
+   "to": "TTZ",
+   "country": "Chad (Republic of)"
+  },
+  {
+   "from": "TUA",
+   "to": "TUZ",
+   "country": "Côte d'Ivoire (Republic of)"
+  },
+  {
+   "from": "TVA",
+   "to": "TXZ",
+   "country": "France"
+  },
+  {
+   "from": "TYA",
+   "to": "TYZ",
+   "country": "Benin (Republic of)"
+  },
+  {
+   "from": "TZA",
+   "to": "TZZ",
+   "country": "Mali (Republic of)"
+  },
+  {
+   "from": "UAA",
+   "to": "UIZ",
+   "country": "Russian Federation"
+  },
+  {
+   "from": "UJA",
+   "to": "UMZ",
+   "country": "Uzbekistan (Republic of)"
+  },
+  {
+   "from": "UNA",
+   "to": "UQZ",
+   "country": "Kazakhstan (Republic of)"
+  },
+  {
+   "from": "URA",
+   "to": "UZZ",
+   "country": "Ukraine"
+  },
+  {
+   "from": "V2A",
+   "to": "V2Z",
+   "country": "Antigua and Barbuda"
+  },
+  {
+   "from": "V3A",
+   "to": "V3Z",
+   "country": "Belize"
+  },
+  {
+   "from": "V4A",
+   "to": "V4Z",
+   "country": "Saint Kitts and Nevis (Federation of)"
+  },
+  {
+   "from": "V5A",
+   "to": "V5Z",
+   "country": "Namibia (Republic of)"
+  },
+  {
+   "from": "V6A",
+   "to": "V6Z",
+   "country": "Micronesia (Federated States of)"
+  },
+  {
+   "from": "V7A",
+   "to": "V7Z",
+   "country": "Marshall Islands (Republic of the)"
+  },
+  {
+   "from": "V8A",
+   "to": "V8Z",
+   "country": "Brunei Darussalam"
+  },
+  {
+   "from": "VAA",
+   "to": "VGZ",
+   "country": "Canada"
+  },
+  {
+   "from": "VHA",
+   "to": "VNZ",
+   "country": "Australia"
+  },
+  {
+   "from": "VOA",
+   "to": "VOZ",
+   "country": "Canada"
+  },
+  {
+   "from": "VPA",
+   "to": "VQZ",
+   "country": "United Kingdom of Great Britain and Northern Ireland"
+  },
+  {
+   "from": "VRA",
+   "to": "VRZ",
+   "country": "China (People's Republic of) - Hong Kong"
+  },
+  {
+   "from": "VSA",
+   "to": "VSZ",
+   "country": "United Kingdom of Great Britain and Northern Ireland"
+  },
+  {
+   "from": "VTA",
+   "to": "VWZ",
+   "country": "India (Republic of)"
+  },
+  {
+   "from": "VXA",
+   "to": "VYZ",
+   "country": "Canada"
+  },
+  {
+   "from": "VZA",
+   "to": "VZZ",
+   "country": "Australia"
+  },
+  {
+   "from": "WAA",
+   "to": "WZZ",
+   "country": "United States of America"
+  },
+  {
+   "from": "XAA",
+   "to": "XIZ",
+   "country": "Mexico"
+  },
+  {
+   "from": "XJA",
+   "to": "XOZ",
+   "country": "Canada"
+  },
+  {
+   "from": "XPA",
+   "to": "XPZ",
+   "country": "Denmark"
+  },
+  {
+   "from": "XQA",
+   "to": "XRZ",
+   "country": "Chile"
+  },
+  {
+   "from": "XSA",
+   "to": "XSZ",
+   "country": "China (People's Republic of)"
+  },
+  {
+   "from": "XTA",
+   "to": "XTZ",
+   "country": "Burkina Faso"
+  },
+  {
+   "from": "XUA",
+   "to": "XUZ",
+   "country": "Cambodia (Kingdom of)"
+  },
+  {
+   "from": "XVA",
+   "to": "XVZ",
+   "country": "Viet Nam (Socialist Republic of)"
+  },
+  {
+   "from": "XWA",
+   "to": "XWZ",
+   "country": "Lao People's Democratic Republic"
+  },
+  {
+   "from": "XXA",
+   "to": "XXZ",
+   "country": "China (People's Republic of) - Macao"
+  },
+  {
+   "from": "XYA",
+   "to": "XZZ",
+   "country": "Myanmar (Union of)"
+  },
+  {
+   "from": "Y2A",
+   "to": "Y9Z",
+   "country": "Germany (Federal Republic of)"
+  },
+  {
+   "from": "YAA",
+   "to": "YAZ",
+   "country": "Afghanistan"
+  },
+  {
+   "from": "YBA",
+   "to": "YHZ",
+   "country": "Indonesia (Republic of)"
+  },
+  {
+   "from": "YIA",
+   "to": "YIZ",
+   "country": "Iraq (Republic of)"
+  },
+  {
+   "from": "YJA",
+   "to": "YJZ",
+   "country": "Vanuatu (Republic of)"
+  },
+  {
+   "from": "YKA",
+   "to": "YKZ",
+   "country": "Syrian Arab Republic"
+  },
+  {
+   "from": "YLA",
+   "to": "YLZ",
+   "country": "Latvia (Republic of)"
+  },
+  {
+   "from": "YMA",
+   "to": "YMZ",
+   "country": "Republic of Türkiye"
+  },
+  {
+   "from": "YNA",
+   "to": "YNZ",
+   "country": "Nicaragua"
+  },
+  {
+   "from": "YOA",
+   "to": "YRZ",
+   "country": "Romania"
+  },
+  {
+   "from": "YSA",
+   "to": "YSZ",
+   "country": "El Salvador (Republic of)"
+  },
+  {
+   "from": "YTA",
+   "to": "YUZ",
+   "country": "Serbia (Republic of)"
+  },
+  {
+   "from": "YVA",
+   "to": "YYZ",
+   "country": "Venezuela (Bolivarian Republic of)"
+  },
+  {
+   "from": "Z2A",
+   "to": "Z2Z",
+   "country": "Zimbabwe (Republic of)"
+  },
+  {
+   "from": "Z3A",
+   "to": "Z3Z",
+   "country": "North Macedonia (Republic of)"
+  },
+  {
+   "from": "Z8A",
+   "to": "Z8Z",
+   "country": "South Sudan (Republic of)"
+  },
+  {
+   "from": "ZAA",
+   "to": "ZAZ",
+   "country": "Albania (Republic of)"
+  },
+  {
+   "from": "ZBA",
+   "to": "ZJZ",
+   "country": "United Kingdom of Great Britain and Northern Ireland"
+  },
+  {
+   "from": "ZKA",
+   "to": "ZMZ",
+   "country": "New Zealand"
+  },
+  {
+   "from": "ZNA",
+   "to": "ZOZ",
+   "country": "United Kingdom of Great Britain and Northern Ireland"
+  },
+  {
+   "from": "ZPA",
+   "to": "ZPZ",
+   "country": "Paraguay (Republic of)"
+  },
+  {
+   "from": "ZQA",
+   "to": "ZQZ",
+   "country": "United Kingdom of Great Britain and Northern Ireland"
+  },
+  {
+   "from": "ZRA",
+   "to": "ZUZ",
+   "country": "South Africa (Republic of)"
+  },
+  {
+   "from": "ZVA",
+   "to": "ZZZ",
+   "country": "Brazil (Federative Republic of)"
+  }
+ ]
+}

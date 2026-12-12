@@ -1,0 +1,10 @@
+{
+  "name": "Gelert: check before you conclude",
+  "short_name": "Gelert",
+  "description": "Free OSINT verification tools that run in your browser.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#07130e",
+  "theme_color": "#07130e",
+  "icons": [{ "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

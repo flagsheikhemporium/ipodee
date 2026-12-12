@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>photo-time-check: when could this photo have been taken?</title>
+<meta name="description" content="Check when a photo could have been taken: what its file's metadata says, and what its shadows say about the sun. Runs in your browser; the photo is not uploaded.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">OSINT JOURNO · verification tool</p>
+    <h1>photo-time-check</h1>
+    <p class="lede">When could this photo have been taken? Compare <b>what the file says</b> (its camera clock and GPS
+      time) with <b>what the shadows say</b> (where the sun must have been), and test a claimed time against both.</p>
+    <p class="warn"><b>This tests a time; it doesn't prove one.</b> Metadata can be wrong, edited or removed, and most
+      social media strip it. A shadow check is only as good as the place, the date and your measurement of the
+      shadow. Say what you measured and how sure you are.</p>
+    <p class="private"><b>Your photo stays on your computer.</b> The page reads the file in this browser tab and sends
+      it nowhere: the page makes no network requests while you use it.</p>
+    <p class="examples"><b>Examples</b> (all invented): <a href="?demo=direction" data-demo="direction">shadow direction</a> ·
+      <a href="?demo=length" data-demo="length">shadow length</a> · <a href="?demo=photo" data-demo="photo">a photo with metadata</a> ·
+      <a href="?demo=measure" data-demo="measure">measuring on a straight-down image</a> · <a href="?demo=range" data-demo="range">a range of dates</a></p>
+  </header>
+
+  <section class="grid">
+    <div class="panel">
+      <h2>1. What the file says</h2>
+      <label class="drop" id="drop">
+        <input type="file" id="file" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp">
+        <span class="drop-title">Choose a photo (optional)</span>
+        <span class="drop-sub">or drop it here · JPEG, PNG or WebP</span>
+      </label>
+      <img id="thumb" class="thumb-photo" alt="The photo you chose" hidden>
+      <div id="meta"><p class="note">The time and place fields from the photo's metadata will appear here. You can
+        also skip this and fill in the check yourself.</p></div>
+    </div>
+
+    <form class="panel" id="form" novalidate>
+      <h2>2. What the shadows say</h2>
+      <fieldset>
+        <legend>Where and when</legend>
+        <label>Coordinates or a map link
+          <input id="where" class="wide" placeholder="-1.2864, 36.8172  or a Google Maps / OpenStreetMap link" autocomplete="off"></label>
+        <div class="row">
+          <label>Latitude <input id="lat" type="number" step="any" min="-90" max="90" required></label>
+          <label>Longitude <input id="lon" type="number" step="any" min="-180" max="180" required></label>
+        </div>
+        <div class="row">
+          <label>Local date <input id="date" type="date" required></label>
+          <label>to (optional) <input id="date2" type="date" title="Test every date in a range, up to a year"></label>
+          <label>Time zone <input id="tz" list="zones" placeholder="+03:00 or Africa/Nairobi" autocomplete="off" required></label>
+        </div>
+        <datalist id="zones"></datalist>
+        <p class="note">Not sure of the date? Give a second date to test every day in between (up to a year).</p>
+        <label>Place name (optional, for the chart) <input id="place" class="wide" maxlength="80"></label>
+      </fieldset>
+      <fieldset>
+        <legend>The shadow you measured</legend>
+        <p class="note">Use a shadow cast by something vertical (a pole, a wall's edge, a person standing) on level
+          ground. Give its direction, or its length compared with the object's height, or both.</p>
+        <div class="row">
+          <label>Direction the shadow points <input id="az" type="number" step="any" min="0" max="360" placeholder="e.g. 250"> °</label>
+          <label>± <input id="tol" type="number" step="any" min="0.5" max="45" value="5"> °</label>
+        </div>
+        <p class="note">Degrees clockwise from true north, from the base of the object towards the tip of its shadow.
+          Measure it by lining the photo up with satellite imagery of the place. Give a range you are confident of.</p>
+        <div class="row">
+          <label>Object height <input id="h" type="number" step="any" min="0"></label>
+          <label>Shadow length <input id="len" type="number" step="any" min="0"></label>
+          <label>± <input id="rtol" type="number" step="any" min="0.5" max="20" value="2"> ° of sun height</label>
+        </div>
+        <p class="note">Same unit for both. Only measurable when you know both lengths on the ground, for example
+          from a known object and a straight-down view or careful perspective work.</p>
+      </fieldset>
+      <fieldset>
+        <legend>Times to test</legend>
+        <label>Claimed local time (optional) <input id="claimed" type="time"></label>
+        <p class="note" id="fromFile">Times in the photo's metadata are tested automatically when a photo has them.</p>
+      </fieldset>
+      <div class="row"><button class="primary" type="submit" id="go">Check</button></div>
+      <p id="status" class="status" role="status"></p>
+    </form>
+  </section>
+
+  <section class="panel" id="measure">
+    <h2>Measure a shadow on an image (optional)</h2>
+    <p class="warn"><b>Only for straight-down images</b>, where angles on the image are angles on the ground: map and
+      satellite-map views (usually corrected for this), or drone photos taken looking straight down. In an ordinary
+      photo taken from the side, a raw satellite or drone image taken at an angle, or a wide-angle lens, perspective
+      bends angles and lengths, so the direction comes out wrong; for those, match the scene to a map instead. The image
+      must not be mirrored or flipped: the reference line corrects rotation only.</p>
+    <div class="row">
+      <span class="note" id="mImgInfo">Choose a straight-down image.</span>
+      <label class="filebtn">Choose an image <input type="file" id="mFile" accept="image/*"></label>
+      <button type="button" id="mUsePhoto" disabled>Use the photo chosen above</button>
+    </div>
+    <div class="row mrow">
+      <button type="button" id="mShadow">1. Draw the shadow</button>
+      <button type="button" id="mRef">2. Draw a reference line</button>
+      <button type="button" id="mClear">Clear</button>
+    </div>
+    <p class="note" id="mHelp">Click points on the ground only: the foot of a vertical object, then the tip of its
+      shadow. Tall things lean in overhead images, so never click the object's top; for a building, use the ground
+      corner directly below the roof corner that casts the shadow's tip. Then draw a line along something you can also
+      find on a map (a road edge, a wall, a field boundary): click its start, then its end, and give its compass bearing
+      from start to end, read on the map.</p>
+    <div class="mstage"><canvas id="mCanvas" aria-label="The image to measure on. Click to place points."></canvas></div>
+    <div class="row">
+      <label>Reference line bearing <input id="mBearing" type="number" step="any" min="0" max="360"> ° (start → end, true north)</label>
+    </div>
+    <div class="row">
+      <label>Reference line length <input id="mRefLen" type="number" step="any" min="0"> m (optional, from the map)</label>
+      <label>Object height <input id="mHeight" type="number" step="any" min="0"> m (optional)</label>
+    </div>
+    <p class="note">For the sun's height: the object's height measured from the ground its shadow falls on, that ground
+      level, the shadow's tip cast by the object's top, and the same scale across the image.</p>
+    <p id="mResult" class="mresult" aria-live="polite"></p>
+    <div class="row"><button type="button" id="mUse" disabled>Use in the check</button></div>
+  </section>
+
+  <section id="out" hidden aria-live="polite">
+    <h2>Result</h2>
+    <div id="exBox" class="ex-box" hidden>
+      <img id="exImg" alt="The input image for this example (a drawing)">
+      <div><p class="ex-title">Input for this example</p><p id="exNote"></p></div>
+    </div>
+    <div id="verdict" class="verdict"></div>
+    <div class="charts">
+      <div class="panel chart-panel"><div id="day"></div></div>
+      <div class="panel chart-panel"><div id="compass"></div></div>
+    </div>
+    <div class="row">
+      <button type="button" id="png">Download the chart (PNG)</button>
+      <label class="link-label">Link to this check (the form inputs only; not the photo)
+        <input id="link" class="wide mono" readonly></label>
+    </div>
+  </section>
+
+  <section class="panel about">
+    <h2>How it works</h2>
+    <ul>
+      <li><b>The file:</b> the page reads the Exif metadata of JPEG, PNG and WebP files: the camera's date and time
+        (and its time zone offset, if recorded), the GPS date and time, which is in UTC, the GPS position, and the
+        editing software. The camera clock is whatever the camera was set to; the GPS time comes from the satellite
+        or network fix and can be the time of an earlier fix. Any of them can be wrong or changed afterwards.</li>
+      <li><b>The shadows:</b> the sun's position is worked out for every minute of the chosen date with the NOAA solar
+        position equations. A shadow points directly away from the sun, so its direction gives the sun's compass
+        direction (azimuth), and the ratio of an object's height to its shadow's length gives the sun's height
+        (elevation). The times that fit both, within your margins, are shown in green.</li>
+      <li><b>Limits:</b> no correction is made for atmospheric refraction, so results within about 3° of the horizon
+        are rough. The object must be vertical and the ground level. Near the equator, direction alone can fit for
+        hours. Shadow length alone usually fits two times of day, one before and one after solar noon. The sun is counted
+        as up from about 0.8° below the computed horizon, where refraction can still make it visible.</li>
+      <li>The same maths is used by the shadow diagram in <a href="https://github.com/Ghongha007/osint-visuals">osint-visuals</a>,
+        which makes a publication-ready version of the chart.</li>
+    </ul>
+  </section>
+
+  <footer>
+    Open source: <a href="https://github.com/Ghongha007/photo-time-check">github.com/Ghongha007/photo-time-check</a> (MIT).
+    Made by <a href="https://huggingface.co/OSINT-JOURNO">OSINT JOURNO</a>.
+  </footer>
+</main>
+<script src="sun.js"></script>
+<script src="exif.js"></script>
+<script src="examples.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "gelert": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/mcp/server.mjs"]
+    },
+    "verify": {
+      "command": "python3",
+      "args": ["-m", "verify_mcp"],
+      "env": { "PYTHONPATH": "${CLAUDE_PLUGIN_ROOT}/vendor" }
+    }
+  }
+}

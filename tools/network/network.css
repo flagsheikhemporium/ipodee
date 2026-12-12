@@ -1,0 +1,31 @@
+.net-bar .row { align-items: center; }
+.net-bar .spacer { flex: 1 1 auto; }
+.btn-file { font: inherit; font-size: .9rem; padding: 6px 12px; border-radius: 6px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); cursor: pointer; position: relative; }
+.btn-file:hover { border-color: var(--accent); }
+.btn-file input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.danger { color: var(--red); }
+.net-grid { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 16px; margin-top: 18px; align-items: start; }
+@media (max-width: 720px) { .net-grid { grid-template-columns: 1fr; } .net-view { order: -1; } .net-graph { height: 420px; } }
+.net-forms form + form { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); }
+.net-forms h2 { font-size: 1.02rem; margin: 0 0 8px; }
+.net-forms label.field { margin: 10px 0 4px; font-size: .9rem; }
+.net-forms input[type=text], .net-forms input[type=url], .net-forms select { width: 100%; font: inherit; font-size: .92rem; padding: 7px 9px; border: 1px solid var(--line); border-radius: 7px; background: var(--bg); color: var(--ink); }
+.net-forms input + input { margin-top: 6px; }
+.net-forms textarea.short { min-height: 56px; font-family: inherit; }
+.net-forms button[type=submit] { margin-top: 12px; width: 100%; }
+.net-view { position: relative; padding: 10px; }
+.net-tools { margin-bottom: 8px; align-items: center; }
+.net-tools #filters button { font-size: .8rem; padding: 3px 9px; border-radius: 999px; display: inline-flex; align-items: center; gap: 6px; }
+.net-tools #filters button[aria-pressed=false] { opacity: .45; }
+.swatch { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.net-graph { height: 560px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); }
+.net-empty { position: absolute; left: 0; right: 0; top: 46%; text-align: center; pointer-events: none; }
+.net-inspect { margin-top: 10px; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; padding: 12px 14px; background: var(--bg); overflow-wrap: anywhere; }
+.net-inspect h3 { margin: 0 0 6px; font-size: 1rem; }
+.net-inspect .row { margin-top: 10px; }
+.problems { margin: 10px 0 0; padding-left: 18px; font-size: .9rem; }
+.problems li { margin: 0 0 4px; color: var(--amber); }
+.problems li.soft { color: var(--muted); }
+table.fixed-links { table-layout: fixed; }
+table.fixed-links th:nth-child(4) { width: 96px; }
+td.conf-unverified { color: var(--amber); } td.conf-confirmed { color: var(--green); }

@@ -1,0 +1,1999 @@
+{
+ "marks": {
+  "source": {
+   "primary": "ICAO, 'Aircraft Nationality Marks, National Emblems and Common Marks' (supplement to Annex 7), edition dated 1/6/26, https://www.icao.int/sites/default/files/airnavigation/NationalityMarks/Nationality_Marks_en.pdf",
+   "primary_archived_copy_used": "https://web.archive.org/web/20261116105759/https://www.icao.int/sites/default/files/airnavigation/NationalityMarks/Nationality_Marks_en.pdf",
+   "primary_note": "icao.int returned HTTP 403 to scripted requests; the Internet Archive copy captured 2026-11-16 was read instead. ICAO says it updates this list twice a year (mid-June and mid-December).",
+   "crosscheck": "FAA Order JO 7340.2 (Contractions), Chapter 4 Section 1, 'Nationality Marks Arranged Alphanumerically', https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap4_section_1.html",
+   "format_and_separator": "Separator values come from presentation patterns in Wikipedia's 'List of aircraft registration prefixes' (secondary, not authoritative), https://en.wikipedia.org/wiki/List_of_aircraft_registration_prefixes. null = not documented in the sources checked. Annex 7 itself is not openly published, so the general hyphen rule could not be quoted.",
+   "special_cases": [
+    "https://www.hkatc.gov.hk/HK_AIP/AIP/GEN/HK_GEN2.1.pdf",
+    "https://images.io.gov.mo/bo/i/2003/28/ordem25/01_Schedule.doc",
+    "https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=K0090006"
+   ]
+  },
+  "retrieved": "2026-11-26",
+  "items": [
+   {
+    "prefix": "YA",
+    "state": "Afghanistan",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists YA for: Afghanistan"
+   },
+   {
+    "prefix": "ZA",
+    "state": "Albania",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "not in FAA JO 7340.2 copy (FAA copy appears older than the ICAO 1/6/26 list)"
+   },
+   {
+    "prefix": "7T",
+    "state": "Algeria",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 7T for: Algeria"
+   },
+   {
+    "prefix": "D2",
+    "state": "Angola",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists D2 for: Angola"
+   },
+   {
+    "prefix": "V2",
+    "state": "Antigua and Barbuda",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists V2 for: Antigua and Barbuda"
+   },
+   {
+    "prefix": "LQ",
+    "state": "Argentina",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists LQ for: Argentina"
+   },
+   {
+    "prefix": "LV",
+    "state": "Argentina",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists LV for: Argentina"
+   },
+   {
+    "prefix": "EK",
+    "state": "Armenia",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists EK for: Armenia"
+   },
+   {
+    "prefix": "VH",
+    "state": "Australia",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists VH for: Australia"
+   },
+   {
+    "prefix": "OE",
+    "state": "Austria",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists OE for: Austria"
+   },
+   {
+    "prefix": "4K",
+    "state": "Azerbaijan",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 4K for: Azerbaijan"
+   },
+   {
+    "prefix": "C6",
+    "state": "Bahamas",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists C6 for: Bahamas"
+   },
+   {
+    "prefix": "A9C",
+    "state": "Bahrain",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists A9C for: Bahrain"
+   },
+   {
+    "prefix": "S2",
+    "state": "Bangladesh",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists S2 for: Bangladesh"
+   },
+   {
+    "prefix": "8P",
+    "state": "Barbados",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 8P for: Barbados"
+   },
+   {
+    "prefix": "EW",
+    "state": "Belarus",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists EW for: Belarus"
+   },
+   {
+    "prefix": "OO",
+    "state": "Belgium",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists OO for: Belgium"
+   },
+   {
+    "prefix": "V3",
+    "state": "Belize",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists V3 for: Belize"
+   },
+   {
+    "prefix": "TY",
+    "state": "Benin",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists TY for: Benin"
+   },
+   {
+    "prefix": "A5",
+    "state": "Bhutan",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists A5 for: Bhutan"
+   },
+   {
+    "prefix": "CP",
+    "state": "Bolivia (Plurinational State of)",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists CP for: Bolivia (Plurinational State of)"
+   },
+   {
+    "prefix": "E7",
+    "state": "Bosnia and Herzegovina",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists E7 for: Bosnia and Herzegovina"
+   },
+   {
+    "prefix": "A2",
+    "state": "Botswana",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists A2 for: Botswana"
+   },
+   {
+    "prefix": "PP",
+    "state": "Brazil",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists PP for: Brazil"
+   },
+   {
+    "prefix": "PR",
+    "state": "Brazil",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists PR for: Brazil"
+   },
+   {
+    "prefix": "PS",
+    "state": "Brazil",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists PS for: Brazil"
+   },
+   {
+    "prefix": "PT",
+    "state": "Brazil",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists PT for: Brazil"
+   },
+   {
+    "prefix": "PU",
+    "state": "Brazil",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists PU for: Brazil"
+   },
+   {
+    "prefix": "V8",
+    "state": "Brunei Darussalam",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists V8 for: Brunei Darussalam"
+   },
+   {
+    "prefix": "LZ",
+    "state": "Bulgaria",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists LZ for: Bulgaria"
+   },
+   {
+    "prefix": "XT",
+    "state": "Burkina Faso",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists XT for: Burkina Faso"
+   },
+   {
+    "prefix": "9U",
+    "state": "Burundi",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 9U for: Burundi"
+   },
+   {
+    "prefix": "D4",
+    "state": "Cabo Verde",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists D4 for: Cabo Verde"
+   },
+   {
+    "prefix": "XU",
+    "state": "Cambodia",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists XU for: Cambodia"
+   },
+   {
+    "prefix": "TJ",
+    "state": "Cameroon",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists TJ for: Cameroon"
+   },
+   {
+    "prefix": "C",
+    "state": "Canada",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists C for: Canada"
+   },
+   {
+    "prefix": "CF",
+    "state": "Canada",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists CF for: Canada"
+   },
+   {
+    "prefix": "TL",
+    "state": "Central African Republic",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists TL for: Central African Republic"
+   },
+   {
+    "prefix": "TT",
+    "state": "Chad",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists TT for: Chad"
+   },
+   {
+    "prefix": "CC",
+    "state": "Chile",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists CC for: Chile"
+   },
+   {
+    "prefix": "B",
+    "state": "China (including Hong Kong SAR and Macao SAR)",
+    "separator": "-",
+    "note": "ICAO lists B for China including Hong Kong SAR and Macao SAR. Mainland format per Wikipedia list (secondary): B-0000 to B-9999, and since 2018 letters may appear in the last two positions. Hong Kong: B- followed by three letters starting H, K or L (Hong Kong AIP GEN 2.1). Macao: B- followed by three letters (Macao Air Navigation Regulation, First Schedule). Taiwan also uses B- followed by five digits (Taiwan Regulations of Aircraft Registration, Art. 22); Taiwan is not in the ICAO list. Decode B- by number format: 5 digits = Taiwan; 3 letters starting H/K/L = Hong Kong; other 3 letters (in practice often M) = Macao; 4 characters = mainland China.",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists B for: China (including Hong Kong SAR and Macao SAR)"
+   },
+   {
+    "prefix": "HJ",
+    "state": "Colombia",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists HJ for: Colombia"
+   },
+   {
+    "prefix": "HK",
+    "state": "Colombia",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists HK for: Colombia"
+   },
+   {
+    "prefix": "D6",
+    "state": "Comoros",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists D6 for: Comoros"
+   },
+   {
+    "prefix": "TN",
+    "state": "Congo",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists TN for: Congo"
+   },
+   {
+    "prefix": "E5",
+    "state": "Cook Islands",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists E5 for: Cook Islands"
+   },
+   {
+    "prefix": "TI",
+    "state": "Costa Rica",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists TI for: Costa Rica"
+   },
+   {
+    "prefix": "TU",
+    "state": "Côte d'Ivoire",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists TU for: Côte d'Ivoire"
+   },
+   {
+    "prefix": "9A",
+    "state": "Croatia",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 9A for: Croatia"
+   },
+   {
+    "prefix": "CU",
+    "state": "Cuba",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists CU for: Cuba"
+   },
+   {
+    "prefix": "5B",
+    "state": "Cyprus",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 5B for: Cyprus"
+   },
+   {
+    "prefix": "OK",
+    "state": "Czechia",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists OK for: Czechia"
+   },
+   {
+    "prefix": "P",
+    "state": "Democratic People's Republic of Korea",
+    "separator": "-",
+    "note": "ICAO flags this mark as differing from Annex 7 paragraph 3.3 (mark not taken from the State's ITU radio call-sign series).",
+    "icao_differs_from_annex7_3_3": true,
+    "crosscheck_faa": "FAA JO 7340.2 lists P for: Democratic People's Republic of Korea"
+   },
+   {
+    "prefix": "9Q",
+    "state": "Democratic Republic of the Congo",
+    "separator": null,
+    "note": "ICAO and FAA list 9Q for the Democratic Republic of the Congo; Wikipedia's list (secondary) shows 9S and 9T formats instead and notes they do not appear in the ICAO document. Unresolved.",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 9Q for: Democratic Republic of the Congo"
+   },
+   {
+    "prefix": "OY",
+    "state": "Denmark",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists OY for: Denmark"
+   },
+   {
+    "prefix": "J2",
+    "state": "Djibouti",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists J2 for: Djibouti"
+   },
+   {
+    "prefix": "J7",
+    "state": "Dominica",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists J7 for: Dominica"
+   },
+   {
+    "prefix": "HI",
+    "state": "Dominican Republic",
+    "separator": "",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists HI for: Dominican Republic"
+   },
+   {
+    "prefix": "HC",
+    "state": "Ecuador",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists HC for: Ecuador"
+   },
+   {
+    "prefix": "SU",
+    "state": "Egypt",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists SU for: Egypt"
+   },
+   {
+    "prefix": "YS",
+    "state": "El Salvador",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists YS for: El Salvador"
+   },
+   {
+    "prefix": "3C",
+    "state": "Equatorial Guinea",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 3C for: Equatorial Guinea"
+   },
+   {
+    "prefix": "E3",
+    "state": "Eritrea",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists E3 for: Eritrea"
+   },
+   {
+    "prefix": "ES",
+    "state": "Estonia",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists ES for: Estonia"
+   },
+   {
+    "prefix": "3DC",
+    "state": "Eswatini",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 3DC for: Eswatini"
+   },
+   {
+    "prefix": "ET",
+    "state": "Ethiopia",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists ET for: Ethiopia"
+   },
+   {
+    "prefix": "DQ",
+    "state": "Fiji",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists DQ for: Fiji"
+   },
+   {
+    "prefix": "OH",
+    "state": "Finland",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists OH for: Finland"
+   },
+   {
+    "prefix": "F",
+    "state": "France",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists F for: France"
+   },
+   {
+    "prefix": "TR",
+    "state": "Gabon",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists TR for: Gabon"
+   },
+   {
+    "prefix": "C5",
+    "state": "Gambia",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists C5 for: Gambia"
+   },
+   {
+    "prefix": "4L",
+    "state": "Georgia",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 4L for: Georgia"
+   },
+   {
+    "prefix": "D",
+    "state": "Germany",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists D for: Germany"
+   },
+   {
+    "prefix": "9G",
+    "state": "Ghana",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 9G for: Ghana"
+   },
+   {
+    "prefix": "9GR",
+    "state": "Ghana",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 9GR for: Ghana"
+   },
+   {
+    "prefix": "SX",
+    "state": "Greece",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists SX for: Greece"
+   },
+   {
+    "prefix": "J3",
+    "state": "Grenada",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists J3 for: Grenada"
+   },
+   {
+    "prefix": "TG",
+    "state": "Guatemala",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists TG for: Guatemala"
+   },
+   {
+    "prefix": "3X",
+    "state": "Guinea",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 3X for: Guinea"
+   },
+   {
+    "prefix": "J5",
+    "state": "Guinea-Bissau",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists J5 for: Guinea-Bissau"
+   },
+   {
+    "prefix": "8R",
+    "state": "Guyana",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 8R for: Guyana"
+   },
+   {
+    "prefix": "HH",
+    "state": "Haiti",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists HH for: Haiti"
+   },
+   {
+    "prefix": "HR",
+    "state": "Honduras",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists HR for: Honduras"
+   },
+   {
+    "prefix": "HA",
+    "state": "Hungary",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists HA for: Hungary"
+   },
+   {
+    "prefix": "TF",
+    "state": "Iceland",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists TF for: Iceland"
+   },
+   {
+    "prefix": "VT",
+    "state": "India",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists VT for: India"
+   },
+   {
+    "prefix": "PK",
+    "state": "Indonesia",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists PK for: Indonesia"
+   },
+   {
+    "prefix": "EP",
+    "state": "Iran (Islamic Republic of)",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists EP for: Iran (Islamic Republic of)"
+   },
+   {
+    "prefix": "YI",
+    "state": "Iraq",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists YI for: Iraq"
+   },
+   {
+    "prefix": "EI",
+    "state": "Ireland",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists EI for: Ireland"
+   },
+   {
+    "prefix": "EJ",
+    "state": "Ireland",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists EJ for: Ireland"
+   },
+   {
+    "prefix": "4X",
+    "state": "Israel",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 4X for: Israel"
+   },
+   {
+    "prefix": "4Z",
+    "state": "Israel",
+    "separator": null,
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "not in FAA JO 7340.2 copy (FAA copy appears older than the ICAO 1/6/26 list)"
+   },
+   {
+    "prefix": "I",
+    "state": "Italy",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists I for: Italy"
+   },
+   {
+    "prefix": "6Y",
+    "state": "Jamaica",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 6Y for: Jamaica"
+   },
+   {
+    "prefix": "JA",
+    "state": "Japan",
+    "separator": "varies",
+    "separator_note": "JA0001-JA9999, JA001A-JA999Z, JA01AA-JA99ZZ without hyphen; JA-AAAA-JA-ZZZZ with hyphen (Wikipedia list).",
+    "note": "Japanese registrations usually have no hyphen (for example JA8089).",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists JA for: Japan"
+   },
+   {
+    "prefix": "JY",
+    "state": "Jordan",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists JY for: Jordan"
+   },
+   {
+    "prefix": "UP",
+    "state": "Kazakhstan",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists UP for: Kazakhstan"
+   },
+   {
+    "prefix": "5Y",
+    "state": "Kenya",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 5Y for: Kenya"
+   },
+   {
+    "prefix": "9K",
+    "state": "Kuwait",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 9K for: Kuwait"
+   },
+   {
+    "prefix": "EX",
+    "state": "Kyrgyzstan",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists EX for: Kyrgyzstan"
+   },
+   {
+    "prefix": "RDPL",
+    "state": "Lao People's Democratic Republic",
+    "separator": "-",
+    "note": "ICAO flags this mark as differing from Annex 7 paragraph 3.3.",
+    "icao_differs_from_annex7_3_3": true,
+    "crosscheck_faa": "FAA JO 7340.2 lists RDPL for: Lao People's Democratic Republic"
+   },
+   {
+    "prefix": "YL",
+    "state": "Latvia",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists YL for: Latvia"
+   },
+   {
+    "prefix": "OD",
+    "state": "Lebanon",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists OD for: Lebanon"
+   },
+   {
+    "prefix": "7P",
+    "state": "Lesotho",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 7P for: Lesotho"
+   },
+   {
+    "prefix": "A8",
+    "state": "Liberia",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists A8 for: Liberia"
+   },
+   {
+    "prefix": "5A",
+    "state": "Libya",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 5A for: Libya"
+   },
+   {
+    "prefix": "HB",
+    "state": "Liechtenstein",
+    "separator": "-",
+    "note": "ICAO: 'HB plus national emblem' for both Switzerland and Liechtenstein; the national emblem on the aircraft distinguishes them.",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists HB for: Liechtenstein; Switzerland"
+   },
+   {
+    "prefix": "LY",
+    "state": "Lithuania",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists LY for: Lithuania"
+   },
+   {
+    "prefix": "LX",
+    "state": "Luxembourg",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists LX for: Luxembourg"
+   },
+   {
+    "prefix": "5R",
+    "state": "Madagascar",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 5R for: Madagascar"
+   },
+   {
+    "prefix": "7Q",
+    "state": "Malawi",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 7Q for: Malawi"
+   },
+   {
+    "prefix": "9M",
+    "state": "Malaysia",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 9M for: Malaysia"
+   },
+   {
+    "prefix": "8Q",
+    "state": "Maldives",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 8Q for: Maldives"
+   },
+   {
+    "prefix": "TZ",
+    "state": "Mali",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists TZ for: Mali"
+   },
+   {
+    "prefix": "9H",
+    "state": "Malta",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 9H for: Malta"
+   },
+   {
+    "prefix": "V7",
+    "state": "Marshall Islands",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists V7 for: Marshall Islands"
+   },
+   {
+    "prefix": "5T",
+    "state": "Mauritania",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 5T for: Mauritania"
+   },
+   {
+    "prefix": "3B",
+    "state": "Mauritius",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 3B for: Mauritius"
+   },
+   {
+    "prefix": "XA",
+    "state": "Mexico",
+    "separator": "-",
+    "note": "ICAO: XA/XB/XC plus national emblem (Mexico).",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists XA for: Mexico"
+   },
+   {
+    "prefix": "XB",
+    "state": "Mexico",
+    "separator": "-",
+    "note": "ICAO: XA/XB/XC plus national emblem (Mexico).",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists XB for: Mexico"
+   },
+   {
+    "prefix": "XC",
+    "state": "Mexico",
+    "separator": "-",
+    "note": "ICAO: XA/XB/XC plus national emblem (Mexico).",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists XC for: Mexico"
+   },
+   {
+    "prefix": "V6",
+    "state": "Micronesia (Federated States of)",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists V6 for: Micronesia (Federated States of)"
+   },
+   {
+    "prefix": "3A",
+    "state": "Monaco",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 3A for: Monaco"
+   },
+   {
+    "prefix": "JU",
+    "state": "Mongolia",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists JU for: Mongolia"
+   },
+   {
+    "prefix": "4O",
+    "state": "Montenegro",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 4O for: Montenegro"
+   },
+   {
+    "prefix": "CN",
+    "state": "Morocco",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists CN for: Morocco"
+   },
+   {
+    "prefix": "C9",
+    "state": "Mozambique",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists C9 for: Mozambique"
+   },
+   {
+    "prefix": "XY",
+    "state": "Myanmar",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists XY for: Myanmar"
+   },
+   {
+    "prefix": "XZ",
+    "state": "Myanmar",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists XZ for: Myanmar"
+   },
+   {
+    "prefix": "V5",
+    "state": "Namibia",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists V5 for: Namibia"
+   },
+   {
+    "prefix": "C2",
+    "state": "Nauru",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists C2 for: Nauru"
+   },
+   {
+    "prefix": "9N",
+    "state": "Nepal",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 9N for: Nepal"
+   },
+   {
+    "prefix": "PH",
+    "state": "Netherlands",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists PH for: Netherlands"
+   },
+   {
+    "prefix": "P4",
+    "state": "Aruba (Netherlands)",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists P4 for: Aruba (Netherlands)"
+   },
+   {
+    "prefix": "PJ",
+    "state": "Curaçao (Netherlands)",
+    "separator": "-",
+    "note": "ICAO: Curaçao and Sint Maarten (Netherlands). The FAA copy still says 'Netherlands Antilles'.",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists PJ for: Netherlands Antilles (Netherlands)"
+   },
+   {
+    "prefix": "PJ",
+    "state": "Sint Maarten (Netherlands)",
+    "separator": "-",
+    "note": "ICAO: Curaçao and Sint Maarten (Netherlands). The FAA copy still says 'Netherlands Antilles'.",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists PJ for: Netherlands Antilles (Netherlands)"
+   },
+   {
+    "prefix": "ZK",
+    "state": "New Zealand",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists ZK for: New Zealand"
+   },
+   {
+    "prefix": "ZL",
+    "state": "New Zealand",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists ZL for: New Zealand"
+   },
+   {
+    "prefix": "ZM",
+    "state": "New Zealand",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists ZM for: New Zealand"
+   },
+   {
+    "prefix": "YN",
+    "state": "Nicaragua",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists YN for: Nicaragua"
+   },
+   {
+    "prefix": "5U",
+    "state": "Niger",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 5U for: Niger"
+   },
+   {
+    "prefix": "5N",
+    "state": "Nigeria",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 5N for: Nigeria"
+   },
+   {
+    "prefix": "Z3",
+    "state": "North Macedonia",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists Z3 for: North Macedonia"
+   },
+   {
+    "prefix": "LN",
+    "state": "Norway",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists LN for: Norway"
+   },
+   {
+    "prefix": "A4O",
+    "state": "Oman",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists A4O for: Oman"
+   },
+   {
+    "prefix": "AP",
+    "state": "Pakistan",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists AP for: Pakistan"
+   },
+   {
+    "prefix": "T8",
+    "state": "Palau",
+    "separator": null,
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists T8 for: Palau"
+   },
+   {
+    "prefix": "HP",
+    "state": "Panama",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists HP for: Panama"
+   },
+   {
+    "prefix": "P2",
+    "state": "Papua New Guinea",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists P2 for: Papua New Guinea"
+   },
+   {
+    "prefix": "ZP",
+    "state": "Paraguay",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "not in FAA JO 7340.2 copy (FAA copy appears older than the ICAO 1/6/26 list)"
+   },
+   {
+    "prefix": "OB",
+    "state": "Peru",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists OB for: Peru"
+   },
+   {
+    "prefix": "RP",
+    "state": "Philippines",
+    "separator": "-",
+    "note": "ICAO flags this mark as differing from Annex 7 paragraph 3.3.",
+    "icao_differs_from_annex7_3_3": true,
+    "crosscheck_faa": "FAA JO 7340.2 lists RP for: Philippines"
+   },
+   {
+    "prefix": "SP",
+    "state": "Poland",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists SP for: Poland"
+   },
+   {
+    "prefix": "CR",
+    "state": "Portugal",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists CR for: Portugal"
+   },
+   {
+    "prefix": "CS",
+    "state": "Portugal",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists CS for: Portugal"
+   },
+   {
+    "prefix": "A7",
+    "state": "Qatar",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists A7 for: Qatar"
+   },
+   {
+    "prefix": "HL",
+    "state": "Republic of Korea",
+    "separator": "",
+    "note": "No hyphen (HL7xxx style, per Wikipedia list).",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists HL for: Republic of Korea"
+   },
+   {
+    "prefix": "ER",
+    "state": "Republic of Moldova",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists ER for: Republic of Moldova"
+   },
+   {
+    "prefix": "YR",
+    "state": "Romania",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists YR for: Romania"
+   },
+   {
+    "prefix": "RA",
+    "state": "Russian Federation",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists RA for: Russian Federation"
+   },
+   {
+    "prefix": "9XR",
+    "state": "Rwanda",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 9XR for: Rwanda"
+   },
+   {
+    "prefix": "V4",
+    "state": "Saint Kitts and Nevis",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists V4 for: Saint Kitts and Nevis"
+   },
+   {
+    "prefix": "J6",
+    "state": "Saint Lucia",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists J6 for: Saint Lucia"
+   },
+   {
+    "prefix": "J8",
+    "state": "Saint Vincent and the Grenadines",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists J8 for: Saint Vincent and the Grenadines"
+   },
+   {
+    "prefix": "5W",
+    "state": "Samoa",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 5W for: Samoa"
+   },
+   {
+    "prefix": "T7",
+    "state": "San Marino",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists T7 for: San Marino"
+   },
+   {
+    "prefix": "S9",
+    "state": "Sao Tome and Principe",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists S9 for: Sao Tome and Principe"
+   },
+   {
+    "prefix": "HZ",
+    "state": "Saudi Arabia",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists HZ for: Saudi Arabia"
+   },
+   {
+    "prefix": "6V",
+    "state": "Senegal",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 6V for: Senegal"
+   },
+   {
+    "prefix": "6W",
+    "state": "Senegal",
+    "separator": null,
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 6W for: Senegal"
+   },
+   {
+    "prefix": "YU",
+    "state": "Serbia",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists YU for: Serbia"
+   },
+   {
+    "prefix": "S7",
+    "state": "Seychelles",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists S7 for: Seychelles"
+   },
+   {
+    "prefix": "9L",
+    "state": "Sierra Leone",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 9L for: Sierra Leone"
+   },
+   {
+    "prefix": "9V",
+    "state": "Singapore",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 9V for: Singapore"
+   },
+   {
+    "prefix": "OM",
+    "state": "Slovakia",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists OM for: Slovakia"
+   },
+   {
+    "prefix": "S5",
+    "state": "Slovenia",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists S5 for: Slovenia"
+   },
+   {
+    "prefix": "H4",
+    "state": "Solomon Islands",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists H4 for: Solomon Islands"
+   },
+   {
+    "prefix": "6O",
+    "state": "Somalia",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 6O for: Somalia"
+   },
+   {
+    "prefix": "ZS",
+    "state": "South Africa",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists ZS for: South Africa"
+   },
+   {
+    "prefix": "ZT",
+    "state": "South Africa",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists ZT for: South Africa"
+   },
+   {
+    "prefix": "ZU",
+    "state": "South Africa",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists ZU for: South Africa"
+   },
+   {
+    "prefix": "Z8",
+    "state": "South Sudan",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "not in FAA JO 7340.2 copy (FAA copy appears older than the ICAO 1/6/26 list)"
+   },
+   {
+    "prefix": "EC",
+    "state": "Spain",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists EC for: Spain"
+   },
+   {
+    "prefix": "4R",
+    "state": "Sri Lanka",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 4R for: Sri Lanka"
+   },
+   {
+    "prefix": "ST",
+    "state": "Sudan",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists ST for: Sudan"
+   },
+   {
+    "prefix": "PZ",
+    "state": "Suriname",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists PZ for: Suriname"
+   },
+   {
+    "prefix": "SE",
+    "state": "Sweden",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists SE for: Sweden"
+   },
+   {
+    "prefix": "HB",
+    "state": "Switzerland",
+    "separator": "-",
+    "note": "ICAO: 'HB plus national emblem' for both Switzerland and Liechtenstein; the national emblem on the aircraft distinguishes them.",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists HB for: Liechtenstein; Switzerland"
+   },
+   {
+    "prefix": "YK",
+    "state": "Syrian Arab Republic",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists YK for: Syrian Arab Republic"
+   },
+   {
+    "prefix": "EY",
+    "state": "Tajikistan",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists EY for: Tajikistan"
+   },
+   {
+    "prefix": "HS",
+    "state": "Thailand",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists HS for: Thailand"
+   },
+   {
+    "prefix": "5V",
+    "state": "Togo",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 5V for: Togo"
+   },
+   {
+    "prefix": "A3",
+    "state": "Tonga",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists A3 for: Tonga"
+   },
+   {
+    "prefix": "9Y",
+    "state": "Trinidad and Tobago",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 9Y for: Trinidad and Tobago"
+   },
+   {
+    "prefix": "TS",
+    "state": "Tunisia",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists TS for: Tunisia"
+   },
+   {
+    "prefix": "TC",
+    "state": "Türkiye",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists TC for: Turkey"
+   },
+   {
+    "prefix": "EZ",
+    "state": "Turkmenistan",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists EZ for: Turkmenistan"
+   },
+   {
+    "prefix": "5X",
+    "state": "Uganda",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 5X for: Uganda"
+   },
+   {
+    "prefix": "UR",
+    "state": "Ukraine",
+    "separator": "varies",
+    "separator_note": "UR-AAA and UR-AAAA with hyphen; UR10000-UR99999 without (Wikipedia list).",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists UR for: Ukraine"
+   },
+   {
+    "prefix": "A6",
+    "state": "United Arab Emirates",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists A6 for: United Arab Emirates"
+   },
+   {
+    "prefix": "G",
+    "state": "United Kingdom",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists G for: United Kingdom"
+   },
+   {
+    "prefix": "VP-A",
+    "state": "Anguilla (United Kingdom)",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists VP-A for: Anguilla (United Kingdom)"
+   },
+   {
+    "prefix": "2",
+    "state": "Bailiwick of Guernsey (United Kingdom)",
+    "separator": "-",
+    "note": "Guernsey uses the single digit 2 followed by a hyphen (2-AAAA per Wikipedia list).",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 2 for: Bailiwick of Guernsey (United Kingdom)"
+   },
+   {
+    "prefix": "VP-B",
+    "state": "Bermuda (United Kingdom)",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists VP-B for: Bermuda (United Kingdom)"
+   },
+   {
+    "prefix": "VQ-B",
+    "state": "Bermuda (United Kingdom)",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists VQ-B for: Bermuda (United Kingdom)"
+   },
+   {
+    "prefix": "VP-C",
+    "state": "Cayman Islands (United Kingdom)",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists VP-C for: Cayman Islands (United Kingdom)"
+   },
+   {
+    "prefix": "VQ-C",
+    "state": "Cayman Islands (United Kingdom)",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "not in FAA JO 7340.2 copy (FAA copy appears older than the ICAO 1/6/26 list)"
+   },
+   {
+    "prefix": "VP-F",
+    "state": "Falkland Islands (Malvinas) (United Kingdom)",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists VP-F for: Falkland Islands (Malvinas) (United Kingdom)"
+   },
+   {
+    "prefix": "VP-G",
+    "state": "Gibraltar (United Kingdom)",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists VP-G for: Gibraltar (United Kingdom)"
+   },
+   {
+    "prefix": "ZD-A",
+    "state": "Gibraltar (United Kingdom)",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "not in FAA JO 7340.2 copy (FAA copy appears older than the ICAO 1/6/26 list)"
+   },
+   {
+    "prefix": "ZD-B",
+    "state": "Gibraltar (United Kingdom)",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "not in FAA JO 7340.2 copy (FAA copy appears older than the ICAO 1/6/26 list)"
+   },
+   {
+    "prefix": "ZD-C",
+    "state": "Gibraltar (United Kingdom)",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "not in FAA JO 7340.2 copy (FAA copy appears older than the ICAO 1/6/26 list)"
+   },
+   {
+    "prefix": "ZD-D",
+    "state": "Gibraltar (United Kingdom)",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "not in FAA JO 7340.2 copy (FAA copy appears older than the ICAO 1/6/26 list)"
+   },
+   {
+    "prefix": "ZD-E",
+    "state": "Gibraltar (United Kingdom)",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "not in FAA JO 7340.2 copy (FAA copy appears older than the ICAO 1/6/26 list)"
+   },
+   {
+    "prefix": "M",
+    "state": "Isle of Man (United Kingdom)",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists M for: Isle of Man (United Kingdom)"
+   },
+   {
+    "prefix": "ZJ",
+    "state": "Jersey (United Kingdom)",
+    "separator": null,
+    "note": "ICAO (1/6/26) still lists ZJ for Jersey; Wikipedia's list places ZJ under retired allocations (2015-2022). Unresolved.",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists ZJ for: Jersey (United Kingdom)"
+   },
+   {
+    "prefix": "VP-M",
+    "state": "Montserrat (United Kingdom)",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists VP-M for: Montserrat (United Kingdom)"
+   },
+   {
+    "prefix": "VQ-H",
+    "state": "St. Helena/Ascension (United Kingdom)",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists VQ-H for: St. Helena/Ascension (United Kingdom)"
+   },
+   {
+    "prefix": "VQ-T",
+    "state": "Turks and Caicos (United Kingdom)",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists VQ-T for: Turks and Caicos (United Kingdom)"
+   },
+   {
+    "prefix": "VP-L",
+    "state": "Virgin Islands (United Kingdom)",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists VP-L for: Virgin Islands (United Kingdom)"
+   },
+   {
+    "prefix": "5H",
+    "state": "United Republic of Tanzania",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 5H for: United Republic of Tanzania"
+   },
+   {
+    "prefix": "N",
+    "state": "United States",
+    "separator": "",
+    "note": "No hyphen: N followed by the registration number (e.g. N12345). Format per Wikipedia list: N1 to N99999, also with up to two trailing letters.",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists N for: United States"
+   },
+   {
+    "prefix": "CX",
+    "state": "Uruguay",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists CX for: Uruguay"
+   },
+   {
+    "prefix": "UK",
+    "state": "Uzbekistan",
+    "separator": "",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists UK for: Uzbekistan"
+   },
+   {
+    "prefix": "YJ",
+    "state": "Vanuatu",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists YJ for: Vanuatu"
+   },
+   {
+    "prefix": "YV",
+    "state": "Venezuela (Bolivarian Republic of)",
+    "separator": "",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists YV for: Venezuela (Bolivarian Republic of)"
+   },
+   {
+    "prefix": "XV",
+    "state": "Viet Nam",
+    "separator": null,
+    "note": "ICAO (1/6/26) and FAA JO 7340.2 both list XV for Viet Nam. Wikipedia's list (secondary) shows Vietnamese aircraft registered VN- (e.g. VN-A100 to VN-A999). Treat VN- as Viet Nam in practice and flag the discrepancy.",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists XV for: Vietnam"
+   },
+   {
+    "prefix": "7O",
+    "state": "Yemen",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 7O for: Yemen"
+   },
+   {
+    "prefix": "9I",
+    "state": "Zambia",
+    "separator": null,
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "not in FAA JO 7340.2 copy (FAA copy appears older than the ICAO 1/6/26 list)"
+   },
+   {
+    "prefix": "9J",
+    "state": "Zambia",
+    "separator": "-",
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists 9J for: Zambia"
+   },
+   {
+    "prefix": "Z",
+    "state": "Zimbabwe",
+    "separator": "-",
+    "note": "Zimbabwe: ICAO lists Z and Z2. An older FAA copy lists only Z and flags it as differing from Annex 7 paragraph 3.3; the current ICAO list carries no such flag for Zimbabwe.",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "FAA JO 7340.2 lists Z for: Zimbabwe"
+   },
+   {
+    "prefix": "Z2",
+    "state": "Zimbabwe",
+    "separator": null,
+    "note": "",
+    "icao_differs_from_annex7_3_3": false,
+    "crosscheck_faa": "not in FAA JO 7340.2 copy (FAA copy appears older than the ICAO 1/6/26 list)"
+   },
+   {
+    "prefix": "B-H / B-K / B-L",
+    "state": "China - Hong Kong SAR",
+    "separator": "-",
+    "note": "Hong Kong AIP GEN 2.1 para 4.1: nationality mark B, hyphen, three-letter registration mark; first letter H, K or L (HAA-HZZ, KAA-KZZ, LAA-LZZ). Not a separate ICAO prefix: falls under ICAO's B for China.",
+    "source": "https://www.hkatc.gov.hk/HK_AIP/AIP/GEN/HK_GEN2.1.pdf",
+    "archived": "https://web.archive.org/web/20230601123119/https://www.hkatc.gov.hk/HK_AIP/AIP/GEN/HK_GEN2.1.pdf",
+    "not_in_icao_list_as_separate_mark": true
+   },
+   {
+    "prefix": "B (3 letters)",
+    "state": "China - Macao SAR",
+    "separator": "-",
+    "note": "Macao Air Navigation Regulation, First Schedule Part B: mark of origin B, hyphen, group of 3 capital letters assigned by the Civil Aviation Authority. The source does not fix the first letter; Wikipedia's list (secondary) gives B-MAA to B-MZZ. Falls under ICAO's B for China.",
+    "source": "https://images.io.gov.mo/bo/i/2003/28/ordem25/01_Schedule.doc",
+    "archived": "https://web.archive.org/web/20250421231635/https://images.io.gov.mo/bo/i/2003/28/ordem25/01_Schedule.doc",
+    "not_in_icao_list_as_separate_mark": true
+   },
+   {
+    "prefix": "B (5 digits)",
+    "state": "Taiwan",
+    "separator": "-",
+    "note": "Taiwan Regulations of Aircraft Registration (amended 2013-03-20), Art. 22: letter B, a dash, then a 5-digit number. Taiwan is not an ICAO Contracting State and does not appear in the ICAO list.",
+    "source": "https://law.moj.gov.tw/ENG/LawClass/LawAll.aspx?pcode=K0090006",
+    "archived": "https://web.archive.org/web/20230426060554/https://law.moj.gov.tw/Eng/LawClass/LawAll.aspx?PCode=K0090006",
+    "not_in_icao_list_as_separate_mark": true
+   },
+   {
+    "prefix": "4YB",
+    "state": "Arab Air Cargo (common mark; established by Jordan and Iraq; State of Registry function: Jordan)",
+    "separator": null,
+    "note": "ICAO common mark allocated to an international operating agency, not a national mark. ICAO holds the series 4YA-4YZ for this purpose.",
+    "source": "https://www.icao.int/sites/default/files/airnavigation/NationalityMarks/Nationality_Marks_en.pdf",
+    "not_in_icao_list_as_separate_mark": false,
+    "common_mark": true,
+    "crosscheck_faa": "FAA JO 7340.2 lists 4YB: Arab Air Cargo (Jordan)"
+   }
+  ]
+ },
+ "squawks": {
+  "items": [
+   {
+    "code": "7700",
+    "meaning": "Emergency",
+    "scope": "worldwide",
+    "source": "https://regulatorylibrary.caa.co.uk/923-2012/Content/Regs/03000_SERA13005_SSR_transponder_Mode_A_code_setting.htm",
+    "basis": "SERA.13005(a)(1) (UK-retained text of EU Regulation 923/2012): 'select Code 7700 to indicate a state of emergency'. Also in Annex 10 Vol IV code set 2 (7400, 7500, 7600, 7700) per Amendment 92 summary (https://www.caaf.org.fj/wp-content/uploads/2026/07/Summary-of-Amendments_Amendment-92-to-Annex-10Vol-IV.pdf) and FAA AIM 4-1-20 (https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html)."
+   },
+   {
+    "code": "7600",
+    "meaning": "Radio-communication failure (lost comms)",
+    "scope": "worldwide",
+    "source": "https://regulatorylibrary.caa.co.uk/923-2012/Content/Regs/03000_SERA13005_SSR_transponder_Mode_A_code_setting.htm",
+    "basis": "SERA.13005(a)(2): 'select Code 7600 to indicate a state of radio-communication failure'. Listed in Annex 10 Vol IV code set 2 (https://www.caaf.org.fj/wp-content/uploads/2026/07/Summary-of-Amendments_Amendment-92-to-Annex-10Vol-IV.pdf)."
+   },
+   {
+    "code": "7500",
+    "meaning": "Unlawful interference (hijack)",
+    "scope": "worldwide",
+    "source": "https://www.caaf.org.fj/wp-content/uploads/2026/07/Summary-of-Amendments_Amendment-92-to-Annex-10Vol-IV.pdf",
+    "basis": "ICAO Annex 10 Vol IV 2.1.4.2.3 (text reproduced by Civil Aviation Authority of Fiji in its Amendment 92 summary): 'Code 7500 to provide recognition of an aircraft which is being subjected to unlawful interference.' Also SERA.13005(a)(3) (https://regulatorylibrary.caa.co.uk/923-2012/Content/Regs/03000_SERA13005_SSR_transponder_Mode_A_code_setting.htm) and FAA AIM 4-1-20: 'Only nondiscrete Code 7500 will be decoded as the hijack code.'"
+   },
+   {
+    "code": "7400",
+    "meaning": "Remotely piloted aircraft system (RPAS/drone) in a lost C2 (command-and-control) link state",
+    "scope": "worldwide (new ICAO standard)",
+    "source": "https://www.caaf.org.fj/wp-content/uploads/2026/07/Summary-of-Amendments_Amendment-92-to-Annex-10Vol-IV.pdf",
+    "basis": "ICAO Annex 10 Vol IV 2.1.4.2.4, added by Amendment 92 (applicable 26 November 2026): 'Code 7400 to provide recognition of a remotely piloted aircraft system (RPAS) in a lost C2 Link state.' Newly applicable; national adoption may lag."
+   },
+   {
+    "code": "2000",
+    "meaning": "No code assigned by ATS (default when no ATS instruction on code setting)",
+    "scope": "UK and EU SERA airspace (ICAO default unless a competent authority prescribes otherwise)",
+    "source": "https://regulatorylibrary.caa.co.uk/923-2012/Content/Regs/03000_SERA13005_SSR_transponder_Mode_A_code_setting.htm",
+    "basis": "SERA.13005(b)(2): 'in the absence of ATS instructions related to code setting, select code 2000 or another code as prescribed by the competent authority'. The ICAO PANS-OPS (Doc 8168) wording could not be checked directly (not openly available)."
+   },
+   {
+    "code": "7000",
+    "meaning": "Conspicuity code: aircraft not receiving air traffic services (typically VFR)",
+    "scope": "UK and EU SERA airspace",
+    "source": "https://regulatorylibrary.caa.co.uk/923-2012/Content/Regs/03000_SERA13005_SSR_transponder_Mode_A_code_setting.htm",
+    "basis": "SERA.13005(b)(3): 'when not receiving air traffic services, select code 7000 in order to improve the detection of suitably equipped aircraft unless otherwise prescribed by the competent authority'."
+   },
+   {
+    "code": "1200",
+    "meaning": "VFR (no other code assigned)",
+    "scope": "United States (FAA)",
+    "source": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html",
+    "basis": "FAA AIM 4-1-20: 'Unless otherwise instructed by an ATC facility, adjust transponder/ADS-B to reply on Mode 3/A Code 1200 regardless of altitude.'"
+   },
+   {
+    "code": "4000",
+    "meaning": "Military aircraft operating VFR or IFR in restricted/warning areas (unless ATC assigns another code)",
+    "scope": "United States (FAA)",
+    "source": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html",
+    "basis": "FAA AIM 4-1-20: 'Military pilots operating VFR or IFR within restricted/warning areas should adjust their transponders to Code 4000 unless another code has been assigned by ATC.'"
+   },
+   {
+    "code": "7777",
+    "meaning": "Reserved for military interceptor operations; civil aircraft should never use it",
+    "scope": "United States (FAA)",
+    "source": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_1.html",
+    "basis": "FAA AIM 4-1-20: 'Under no circumstances should a pilot of a civil aircraft operate the transponder on Code 7777. This code is reserved for military interceptor operations.'"
+   }
+  ]
+ },
+ "notes": [
+  "Count: 233 ICAO nationality-mark entries (one per prefix-State pair; Brazil, Mexico, South Africa and others have several), 1 ICAO common mark (4YB) and 3 sub-format entries for Hong Kong, Macao and Taiwan.",
+  "Cross-check: 221 of the 233 ICAO prefixes appear in the FAA JO 7340.2 copy with the same State. The 12 missing from FAA (4Z, 9I, VQ-C, Z2, Z8, ZA, ZD-A to ZD-E, ZP) appear to be newer ICAO additions. FAA naming differs in places (Turkey vs Türkiye; PJ as Netherlands Antilles vs Curaçao/Sint Maarten).",
+  "ICAO list section 2: Contracting States that have not notified nationality marks: Andorra, Kiribati, Timor-Leste, Tuvalu. Section 3: non-Contracting State that has not notified: Holy See.",
+  "Military and other state aircraft: the Chicago Convention, Art. 3, applies only to civil aircraft. Aircraft used in military, customs and police services are 'state aircraft' (ICAO Doc 7300, https://www.icao.int/publications/Documents/7300_9ed.pdf; archived copy read: https://web.archive.org/web/20251209235949/https://www2023.icao.int/publications/Documents/7300_9ed.pdf), so the nationality-mark system does not cover them. Wikipedia (https://en.wikipedia.org/wiki/Aircraft_registration, secondary) notes that most military aircraft use tail codes and serial numbers and are most often not given civil registrations. A serial number on a military aircraft cannot be decoded with this table.",
+  "Government-owned non-military aircraft may still carry civil registrations (Wikipedia, secondary).",
+  "Squawk caveats: a Mode A code is set by the crew and can be entered by mistake. Codes other than 7500/7600/7700 (and the new 7400) are assigned nationally or regionally, so 1200, 7000, 2000, 4000 and 7777 must be read against the airspace the aircraft is in. ICAO Doc 4444 and Doc 8168 (PANS) are not openly available and were not quoted directly; the worldwide codes rest on the SERA text, which transposes the ICAO provisions, on Annex 10 Vol IV as reproduced by CAA Fiji, and on the FAA AIM.",
+  "FAA AIM 4-1-20 also notes that discrete codes 7600-7677 and 7700-7777 trigger special indicators in US automated ATC systems.",
+  "Retrieval: all sources read 2026-11-26. ICAO and Hong Kong AIP pages were read from Internet Archive copies (icao.int returned 403; the HK AIP URL now returns 404)."
+ ]
+}

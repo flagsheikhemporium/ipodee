@@ -1,0 +1,60 @@
+<!-- 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pivot: what an indicator is, and where to look it up</title>
+<meta name="description" content="Paste an IP address, domain, URL, file hash, CVE, ATT&amp;CK ID, AS number or coordinates. See what it is, what it can't tell you, and where to look it up. Runs in your browser.">
+<link rel="stylesheet" href="../_shared/tool.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">OSINT JOURNO · verification tool</p>
+    <h1>pivot</h1>
+    <p class="lede">Paste a network indicator or a pair of coordinates and see what it is, what it can't tell you, and where to look it up: an <b>IP address</b>, <b>domain</b>, <b>URL</b>, <b>file hash</b>, <b>CVE</b>, <b>ATT&amp;CK ID</b>, <b>AS number</b> or <b>coordinates</b>. Defanged forms such as <span class="mono">hxxps://example[.]com</span> are read as what they mean.</p>
+    <p class="private"><b>Nothing you type leaves this page until you choose a lookup.</b> The page recognises formats and looks nothing up itself. Each lookup link opens an outside site and sends the indicator to that site.</p>
+  </header>
+
+  <section class="panel">
+    <form id="form" autocomplete="off">
+      <label class="field" for="q">Indicator or coordinates</label>
+      <div class="row">
+        <input id="q" name="q" type="text" spellcheck="false" autocapitalize="off" placeholder="e.g. 8.8.8.8, example[.]com, CVE-2021-44228, T1566, 48.8584, 2.2945">
+        <button class="primary" type="submit">Read it</button>
+      </div>
+    </form>
+    <p class="note">Try:
+      <button type="button" class="ex">8.8.8.8</button>
+      <button type="button" class="ex">192.168.1.10</button>
+      <button type="button" class="ex">2001:db8::1</button>
+      <button type="button" class="ex">hxxps://example[.]com/login?next=/home</button>
+      <button type="button" class="ex">d41d8cd98f00b204e9800998ecf8427e</button>
+      <button type="button" class="ex">CVE-2021-44228</button>
+      <button type="button" class="ex">T1566.001</button>
+      <button type="button" class="ex">AS15169</button>
+      <button type="button" class="ex">48.8584, 2.2945</button></p>
+  </section>
+
+  <section id="results" aria-live="polite"></section>
+
+  <section class="panel about">
+    <h2>What this page does, and what it doesn't</h2>
+    <ul>
+      <li>It reads the <b>format</b> of what you paste. It does not check whether an address is live, a domain is registered, a hash is malicious or a CVE exists.</li>
+      <li><b>A lookup can be seen.</b> The site you open records your query, and some show recent searches to other users. Asking a service to scan a link makes it fetch that link, which can alert whoever runs the server. For sensitive work, decide what you are willing to reveal before you click.</li>
+      <li>Reserved ranges come from the IANA special-purpose address registries and the RFCs named beside each answer.</li>
+      <li>It doesn't look up people. For an email address it reads the domain part only.</li>
+      <li>The lookup sites are independent services with their own terms, accuracy and gaps. Compare more than one.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Part of <a href="https://github.com/OSINT-JOURNO/gelert">Gelert</a> (MIT). Made by <a href="https://github.com/OSINT-JOURNO">OSINT JOURNO</a>.</p>
+  </footer>
+</main>
+<script src="../../core.js"></script>
+<script src="pivot.js"></script>
+</body>
+</html>

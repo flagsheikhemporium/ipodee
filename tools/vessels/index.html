@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>vessel-list: search OSINT JOURNO's list of Chinese state-linked vessels</title>
+<meta name="description" content="Search an open, sourced list of Chinese research and survey ships, navy ships, coast guard cutters and boats reported as maritime militia, by name, IMO, MMSI, call sign or hull number.">
+<link rel="stylesheet" href="../_shared/tool.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">OSINT JOURNO · verification tool</p>
+    <h1>vessel-list</h1>
+    <p class="lede">Search OSINT JOURNO's open list of <b>Chinese state-linked vessels</b> by name, IMO number, MMSI, call sign or hull number: research and survey ships, navy survey, intelligence and space-tracking ships, coast guard cutters, and boats that named sources report as maritime militia. Every entry shows who says so and how sure the list is.</p>
+    <p class="warn"><b>A short list, not a register.</b> A ship that isn't here may still be state-linked. A matching MMSI or call sign shows what a transponder is sending, which can be copied or spoofed: confirm the ship from its track, its size and dated imagery.</p>
+    <p class="private"><b>Nothing you type leaves this page.</b> The list is loaded with the page and searched in your browser.</p>
+  </header>
+
+  <section class="panel">
+    <form id="form" autocomplete="off">
+      <label class="field" for="q">Name or identifier</label>
+      <div class="row">
+        <input id="q" name="q" type="text" spellcheck="false" placeholder="e.g. Da Yang Hao, 413212230, 9861342, BQPY, 5901, 大洋号">
+        <button class="primary" type="submit">Search</button>
+      </div>
+    </form>
+    <div class="row" id="cats" role="group" aria-label="Show one kind of vessel"></div>
+    <p id="status" class="status" role="status">Loading the list…</p>
+  </section>
+
+  <section id="results" aria-live="polite"></section>
+
+  <section class="panel about">
+    <h2>About the list</h2>
+    <ul>
+      <li>It is the <a href="https://github.com/OSINT-JOURNO/china-state-vessels">china-state-vessels</a> dataset (CC BY 4.0), shown as published: this page adds nothing and changes nothing. The method and the corrections log are in the repository.</li>
+      <li>“Reported maritime militia” is an assessment made by the organisation named beside it, not a finding by OSINT JOURNO.</li>
+      <li>Identifiers come from the sources listed for each ship. Where the ITU ship register was checked, the result is shown.</li>
+      <li>Each entry shows the date it was last checked. Ships are renamed, reflagged and renumbered.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Part of <a href="https://github.com/OSINT-JOURNO/gelert">Gelert</a> (MIT). Data: OSINT JOURNO, CC BY 4.0.</p>
+  </footer>
+</main>
+<script src="../../core.js"></script>
+<script src="vessels.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "name": "osint-journo",
+  "owner": { "name": "OSINT JOURNO", "url": "https://github.com/OSINT-JOURNO" },
+  "metadata": { "description": "Open-source investigation tools and skills from OSINT JOURNO." },
+  "plugins": [
+    {
+      "name": "gelert",
+      "source": "./agent",
+      "description": "Verification checks an agent can call (identifiers, indicators, vessel list, country sources, page history, sun position), a method to follow, a verifier agent and a case log.",
+      "category": "productivity"
+    },
+    {
+      "name": "osint-skills",
+      "source": { "source": "url", "url": "https://github.com/Ghongha007/osint-skills.git" },
+      "description": "Skills for verification and investigation: geolocation, chronolocation, image verification, evidence archiving, claim attribution and network mapping.",
+      "category": "productivity"
+    },
+    {
+      "name": "osint-visuals",
+      "source": { "source": "url", "url": "https://github.com/Ghongha007/osint-visuals.git" },
+      "description": "Skills that turn evidence into graphics: ship and flight tracks, shadow diagrams, 3D scenes, locator maps, before/after sliders, scroll stories and networks.",
+      "category": "productivity"
+    }
+  ]
+}

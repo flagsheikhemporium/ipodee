@@ -1,0 +1,85 @@
+<!-- free signals: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OSINT Globe: public sources for investigating any country</title>
+<meta name="description" content="Turn the globe, pick a country and open a checked list of its public records, open data and research sources. By OSINT JOURNO.">
+<meta property="og:title" content="OSINT Globe: pick a country, get its sources">
+<meta property="og:description" content="Checked lists of public records, open data and research sources for investigating a country.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://ghongha007.github.io/osint-globe/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#070b10">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <header class="intro">
+    <p class="eyebrow">OSINT JOURNO</p>
+    <h1>Pick a country.<br>Get its sources.</h1>
+    <p class="lede">Checked lists of public records, open data and research sources for investigating a country.
+      <span id="stats"></span></p>
+    <div class="search">
+      <label for="q" class="sr">Find a country</label>
+      <input id="q" type="search" placeholder="Find a country" autocomplete="off" spellcheck="false"
+        role="combobox" aria-expanded="false" aria-controls="results" aria-autocomplete="list">
+      <ul id="results" role="listbox" hidden></ul>
+    </div>
+  </header>
+
+  <section class="stage" aria-label="Globe">
+    <canvas id="globe" tabindex="0" role="img" aria-describedby="hint"
+      aria-label="A globe you can turn. Countries with a source list are highlighted. The same lists are linked below."></canvas>
+    <div id="tip" class="tip" hidden></div>
+    <div class="controls">
+      <button type="button" id="zin" aria-label="Zoom in">+</button>
+      <button type="button" id="zout" aria-label="Zoom out">&minus;</button>
+    </div>
+    <p class="hint" id="hint"><span class="mouse">Drag or use the arrow keys to turn · scroll or + − to zoom · click a country</span><span class="touch">Drag to turn · pinch to zoom · tap a country</span></p>
+  </section>
+
+  <section id="card" class="card" aria-live="polite">
+    <p class="card-idle">Countries in <span class="key"></span> teal have a list. Click any country to open its
+      list, or to ask for one.</p>
+  </section>
+
+  <nav class="lists" aria-label="Country lists">
+    <h2>Lists so far</h2>
+    <ul id="lists" class="chips">
+        <!-- lists:start -->
+        <li><a href="https://github.com/Ghongha007/china-osint">China</a></li>
+        <li><a href="https://github.com/Ghongha007/india-osint">India</a></li>
+        <li><a href="https://github.com/Ghongha007/iran-osint">Iran</a></li>
+        <li><a href="https://github.com/Ghongha007/japan-osint">Japan</a></li>
+        <li><a href="https://github.com/Ghongha007/north-korea-osint">North Korea</a></li>
+        <li><a href="https://github.com/Ghongha007/pakistan-osint">Pakistan</a></li>
+        <li><a href="https://github.com/Ghongha007/russia-osint">Russia</a></li>
+        <li><a href="https://github.com/Ghongha007/ukraine-osint">Ukraine</a></li>
+        <li><a href="https://github.com/Ghongha007/uk-osint">United Kingdom</a></li>
+        <li><a href="https://github.com/Ghongha007/usa-osint">United States</a></li>
+        <!-- lists:end -->
+    </ul>
+    <p class="more"><a id="suggest" href="https://github.com/Ghongha007/osint-globe/issues/new?template=country-request.yml">Suggest a country</a>
+      · <a href="https://github.com/Ghongha007/osint-globe/blob/main/docs/how-a-list-is-built.md">How a list is built</a></p>
+  </nav>
+</main>
+
+<footer>
+  <p>Made by <a href="https://github.com/OSINT-JOURNO">OSINT JOURNO</a> ·
+    <a href="https://www.instagram.com/osint_journo/">Instagram</a> ·
+    <a href="https://osintjourno.substack.com">Substack</a> ·
+    <a href="https://github.com/Ghongha007/osint-globe">Source</a></p>
+  <p class="fine">Map data: Natural Earth (public domain), adapted. India's boundary follows the Survey of India's
+    depiction, simplified for a globe. Elsewhere the map follows United Nations recognition; there, showing a boundary or a
+    name is not an endorsement of any claim.
+    <a href="https://github.com/Ghongha007/osint-globe#boundaries">About the boundaries</a>.</p>
+</footer>
+
+<script src="vendor/d3-array.min.js"></script>
+<script src="vendor/d3-geo.min.js"></script>
+<script src="vendor/topojson-client.min.js"></script>
+<script src="globe.js"></script>
+</body>
+</html>

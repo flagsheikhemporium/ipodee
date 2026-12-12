@@ -1,0 +1,29 @@
+{
+  "name": "gelert",
+  "description": "Verification checks for open-source investigators, as tools an agent can call: decode ship and aircraft identifiers, read network indicators and coordinates, search a list of Chinese state-linked vessels, find a country's public records, look up page history and sun position, and keep a case log. Comes with a method the agent follows and a verifier agent.",
+  "version": "0.1.0",
+  "author": {
+    "name": "OSINT JOURNO",
+    "url": "https://github.com/OSINT-JOURNO"
+  },
+  "homepage": "https://github.com/OSINT-JOURNO/gelert",
+  "repository": "https://github.com/OSINT-JOURNO/gelert",
+  "license": "MIT",
+  "keywords": [
+    "osint",
+    "verification",
+    "journalism",
+    "fact-checking",
+    "threat-intelligence",
+    "mcp"
+  ],
+  "network": {
+    "hosts": [
+      "web.archive.org",
+      "archive.org",
+      "rdap.org",
+      "cloudflare-dns.com",
+      "crt.sh"
+    ]
+  }
+}

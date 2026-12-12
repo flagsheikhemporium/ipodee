@@ -1,0 +1,1066 @@
+{
+ "countries": [
+  {
+   "iso": "AF",
+   "name": "Afghanistan"
+  },
+  {
+   "iso": "AL",
+   "name": "Albania"
+  },
+  {
+   "iso": "DZ",
+   "name": "Algeria"
+  },
+  {
+   "iso": "AS",
+   "name": "American Samoa"
+  },
+  {
+   "iso": "AD",
+   "name": "Andorra"
+  },
+  {
+   "iso": "AO",
+   "name": "Angola"
+  },
+  {
+   "iso": "AI",
+   "name": "Anguilla"
+  },
+  {
+   "iso": "AG",
+   "name": "Antigua and Barbuda"
+  },
+  {
+   "iso": "AR",
+   "name": "Argentina"
+  },
+  {
+   "iso": "AM",
+   "name": "Armenia"
+  },
+  {
+   "iso": "AW",
+   "name": "Aruba"
+  },
+  {
+   "iso": "X-ATC",
+   "name": "Ashmore and Cartier Islands"
+  },
+  {
+   "iso": "AU",
+   "name": "Australia"
+  },
+  {
+   "iso": "AT",
+   "name": "Austria"
+  },
+  {
+   "iso": "AZ",
+   "name": "Azerbaijan"
+  },
+  {
+   "iso": "BS",
+   "name": "Bahamas"
+  },
+  {
+   "iso": "BH",
+   "name": "Bahrain"
+  },
+  {
+   "iso": "BD",
+   "name": "Bangladesh"
+  },
+  {
+   "iso": "BB",
+   "name": "Barbados"
+  },
+  {
+   "iso": "BY",
+   "name": "Belarus"
+  },
+  {
+   "iso": "BE",
+   "name": "Belgium"
+  },
+  {
+   "iso": "BZ",
+   "name": "Belize"
+  },
+  {
+   "iso": "BJ",
+   "name": "Benin"
+  },
+  {
+   "iso": "BM",
+   "name": "Bermuda"
+  },
+  {
+   "iso": "BT",
+   "name": "Bhutan"
+  },
+  {
+   "iso": "BO",
+   "name": "Bolivia"
+  },
+  {
+   "iso": "BA",
+   "name": "Bosnia and Herzegovina"
+  },
+  {
+   "iso": "BW",
+   "name": "Botswana"
+  },
+  {
+   "iso": "BR",
+   "name": "Brazil"
+  },
+  {
+   "iso": "VG",
+   "name": "British Virgin Islands"
+  },
+  {
+   "iso": "BN",
+   "name": "Brunei"
+  },
+  {
+   "iso": "BG",
+   "name": "Bulgaria"
+  },
+  {
+   "iso": "BF",
+   "name": "Burkina Faso"
+  },
+  {
+   "iso": "BI",
+   "name": "Burundi"
+  },
+  {
+   "iso": "CV",
+   "name": "Cabo Verde"
+  },
+  {
+   "iso": "KH",
+   "name": "Cambodia"
+  },
+  {
+   "iso": "CM",
+   "name": "Cameroon"
+  },
+  {
+   "iso": "CA",
+   "name": "Canada"
+  },
+  {
+   "iso": "KY",
+   "name": "Cayman Islands"
+  },
+  {
+   "iso": "CF",
+   "name": "Central African Republic"
+  },
+  {
+   "iso": "TD",
+   "name": "Chad"
+  },
+  {
+   "iso": "CL",
+   "name": "Chile"
+  },
+  {
+   "iso": "CN",
+   "name": "China",
+   "sources": 170,
+   "checked": "2026-11-19",
+   "repo": "https://github.com/Ghongha007/china-osint",
+   "topics": [
+    "Companies and money",
+    "Sanctions, export controls and entity lists",
+    "Courts and law",
+    "Government, Party and officials",
+    "Tenders and state procurement",
+    "Patents, papers and research"
+   ]
+  },
+  {
+   "iso": "X-IOA",
+   "name": "Christmas Island and Cocos (Keeling) Islands"
+  },
+  {
+   "iso": "X-CLP",
+   "name": "Clipperton Island"
+  },
+  {
+   "iso": "CO",
+   "name": "Colombia"
+  },
+  {
+   "iso": "KM",
+   "name": "Comoros"
+  },
+  {
+   "iso": "CK",
+   "name": "Cook Islands"
+  },
+  {
+   "iso": "X-CSI",
+   "name": "Coral Sea Islands"
+  },
+  {
+   "iso": "CR",
+   "name": "Costa Rica"
+  },
+  {
+   "iso": "HR",
+   "name": "Croatia"
+  },
+  {
+   "iso": "CU",
+   "name": "Cuba"
+  },
+  {
+   "iso": "CW",
+   "name": "Curaçao"
+  },
+  {
+   "iso": "CY",
+   "name": "Cyprus"
+  },
+  {
+   "iso": "CZ",
+   "name": "Czechia"
+  },
+  {
+   "iso": "CI",
+   "name": "Côte d'Ivoire"
+  },
+  {
+   "iso": "CD",
+   "name": "Democratic Republic of the Congo"
+  },
+  {
+   "iso": "DK",
+   "name": "Denmark"
+  },
+  {
+   "iso": "DJ",
+   "name": "Djibouti"
+  },
+  {
+   "iso": "DM",
+   "name": "Dominica"
+  },
+  {
+   "iso": "DO",
+   "name": "Dominican Republic"
+  },
+  {
+   "iso": "EC",
+   "name": "Ecuador"
+  },
+  {
+   "iso": "EG",
+   "name": "Egypt"
+  },
+  {
+   "iso": "SV",
+   "name": "El Salvador"
+  },
+  {
+   "iso": "GQ",
+   "name": "Equatorial Guinea"
+  },
+  {
+   "iso": "ER",
+   "name": "Eritrea"
+  },
+  {
+   "iso": "EE",
+   "name": "Estonia"
+  },
+  {
+   "iso": "SZ",
+   "name": "Eswatini"
+  },
+  {
+   "iso": "ET",
+   "name": "Ethiopia"
+  },
+  {
+   "iso": "FK",
+   "name": "Falkland Islands (Malvinas)"
+  },
+  {
+   "iso": "FO",
+   "name": "Faroe Islands"
+  },
+  {
+   "iso": "FJ",
+   "name": "Fiji"
+  },
+  {
+   "iso": "FI",
+   "name": "Finland"
+  },
+  {
+   "iso": "FR",
+   "name": "France"
+  },
+  {
+   "iso": "PF",
+   "name": "French Polynesia"
+  },
+  {
+   "iso": "TF",
+   "name": "French Southern and Antarctic Lands"
+  },
+  {
+   "iso": "GA",
+   "name": "Gabon"
+  },
+  {
+   "iso": "GM",
+   "name": "Gambia"
+  },
+  {
+   "iso": "GE",
+   "name": "Georgia"
+  },
+  {
+   "iso": "DE",
+   "name": "Germany"
+  },
+  {
+   "iso": "GH",
+   "name": "Ghana"
+  },
+  {
+   "iso": "GI",
+   "name": "Gibraltar"
+  },
+  {
+   "iso": "GR",
+   "name": "Greece"
+  },
+  {
+   "iso": "GL",
+   "name": "Greenland"
+  },
+  {
+   "iso": "GD",
+   "name": "Grenada"
+  },
+  {
+   "iso": "GU",
+   "name": "Guam"
+  },
+  {
+   "iso": "GT",
+   "name": "Guatemala"
+  },
+  {
+   "iso": "GG",
+   "name": "Guernsey"
+  },
+  {
+   "iso": "GN",
+   "name": "Guinea"
+  },
+  {
+   "iso": "GW",
+   "name": "Guinea-Bissau"
+  },
+  {
+   "iso": "GY",
+   "name": "Guyana"
+  },
+  {
+   "iso": "HT",
+   "name": "Haiti"
+  },
+  {
+   "iso": "HM",
+   "name": "Heard Island and McDonald Islands"
+  },
+  {
+   "iso": "VA",
+   "name": "Holy See (Vatican City)"
+  },
+  {
+   "iso": "HN",
+   "name": "Honduras"
+  },
+  {
+   "iso": "HU",
+   "name": "Hungary"
+  },
+  {
+   "iso": "IS",
+   "name": "Iceland"
+  },
+  {
+   "iso": "IN",
+   "name": "India",
+   "sources": 179,
+   "checked": "2026-11-16",
+   "repo": "https://github.com/Ghongha007/india-osint",
+   "topics": [
+    "Companies and money",
+    "Courts and law",
+    "Parliament and government",
+    "Tenders and spending",
+    "Land, property and environment",
+    "Maps, satellite and geodata"
+   ]
+  },
+  {
+   "iso": "ID",
+   "name": "Indonesia"
+  },
+  {
+   "iso": "IR",
+   "name": "Iran",
+   "sources": 174,
+   "checked": "2026-11-29",
+   "repo": "https://github.com/Ghongha007/iran-osint",
+   "topics": [
+    "Companies and money",
+    "Sanctions and export controls",
+    "Oil, shipping and trade",
+    "Courts and law",
+    "Government, parliament and officials",
+    "Tenders and procurement"
+   ]
+  },
+  {
+   "iso": "IQ",
+   "name": "Iraq"
+  },
+  {
+   "iso": "IE",
+   "name": "Ireland"
+  },
+  {
+   "iso": "IM",
+   "name": "Isle of Man"
+  },
+  {
+   "iso": "IL",
+   "name": "Israel"
+  },
+  {
+   "iso": "IT",
+   "name": "Italy"
+  },
+  {
+   "iso": "JM",
+   "name": "Jamaica"
+  },
+  {
+   "iso": "JP",
+   "name": "Japan",
+   "sources": 179,
+   "checked": "2026-11-30",
+   "repo": "https://github.com/Ghongha007/japan-osint",
+   "topics": [
+    "Companies and money",
+    "Sanctions, export controls and economic security",
+    "Courts, law and information disclosure",
+    "Diet, government and officials",
+    "Political funds and elections",
+    "Procurement, budgets and aid"
+   ]
+  },
+  {
+   "iso": "JE",
+   "name": "Jersey"
+  },
+  {
+   "iso": "JO",
+   "name": "Jordan"
+  },
+  {
+   "iso": "KZ",
+   "name": "Kazakhstan"
+  },
+  {
+   "iso": "KE",
+   "name": "Kenya"
+  },
+  {
+   "iso": "KI",
+   "name": "Kiribati"
+  },
+  {
+   "iso": "KW",
+   "name": "Kuwait"
+  },
+  {
+   "iso": "KG",
+   "name": "Kyrgyzstan"
+  },
+  {
+   "iso": "LA",
+   "name": "Laos"
+  },
+  {
+   "iso": "LV",
+   "name": "Latvia"
+  },
+  {
+   "iso": "LB",
+   "name": "Lebanon"
+  },
+  {
+   "iso": "LS",
+   "name": "Lesotho"
+  },
+  {
+   "iso": "LR",
+   "name": "Liberia"
+  },
+  {
+   "iso": "LY",
+   "name": "Libya"
+  },
+  {
+   "iso": "LI",
+   "name": "Liechtenstein"
+  },
+  {
+   "iso": "LT",
+   "name": "Lithuania"
+  },
+  {
+   "iso": "LU",
+   "name": "Luxembourg"
+  },
+  {
+   "iso": "MG",
+   "name": "Madagascar"
+  },
+  {
+   "iso": "MW",
+   "name": "Malawi"
+  },
+  {
+   "iso": "MY",
+   "name": "Malaysia"
+  },
+  {
+   "iso": "MV",
+   "name": "Maldives"
+  },
+  {
+   "iso": "ML",
+   "name": "Mali"
+  },
+  {
+   "iso": "MT",
+   "name": "Malta"
+  },
+  {
+   "iso": "MH",
+   "name": "Marshall Islands"
+  },
+  {
+   "iso": "MR",
+   "name": "Mauritania"
+  },
+  {
+   "iso": "MU",
+   "name": "Mauritius"
+  },
+  {
+   "iso": "MX",
+   "name": "Mexico"
+  },
+  {
+   "iso": "FM",
+   "name": "Micronesia"
+  },
+  {
+   "iso": "MD",
+   "name": "Moldova"
+  },
+  {
+   "iso": "MC",
+   "name": "Monaco"
+  },
+  {
+   "iso": "MN",
+   "name": "Mongolia"
+  },
+  {
+   "iso": "ME",
+   "name": "Montenegro"
+  },
+  {
+   "iso": "MS",
+   "name": "Montserrat"
+  },
+  {
+   "iso": "MA",
+   "name": "Morocco"
+  },
+  {
+   "iso": "MZ",
+   "name": "Mozambique"
+  },
+  {
+   "iso": "MM",
+   "name": "Myanmar"
+  },
+  {
+   "iso": "NA",
+   "name": "Namibia"
+  },
+  {
+   "iso": "NR",
+   "name": "Nauru"
+  },
+  {
+   "iso": "NP",
+   "name": "Nepal"
+  },
+  {
+   "iso": "NL",
+   "name": "Netherlands"
+  },
+  {
+   "iso": "NC",
+   "name": "New Caledonia"
+  },
+  {
+   "iso": "NZ",
+   "name": "New Zealand"
+  },
+  {
+   "iso": "NI",
+   "name": "Nicaragua"
+  },
+  {
+   "iso": "NE",
+   "name": "Niger"
+  },
+  {
+   "iso": "NG",
+   "name": "Nigeria"
+  },
+  {
+   "iso": "NU",
+   "name": "Niue"
+  },
+  {
+   "iso": "NF",
+   "name": "Norfolk Island"
+  },
+  {
+   "iso": "KP",
+   "name": "North Korea",
+   "sources": 173,
+   "checked": "2026-11-29",
+   "repo": "https://github.com/Ghongha007/north-korea-osint",
+   "topics": [
+    "State media and its monitors",
+    "Leadership, government and law",
+    "UN sanctions and their monitors",
+    "National sanctions and enforcement",
+    "Ships, trade and money",
+    "Cyber operations and crypto theft"
+   ]
+  },
+  {
+   "iso": "MK",
+   "name": "North Macedonia"
+  },
+  {
+   "iso": "MP",
+   "name": "Northern Mariana Islands"
+  },
+  {
+   "iso": "NO",
+   "name": "Norway"
+  },
+  {
+   "iso": "OM",
+   "name": "Oman"
+  },
+  {
+   "iso": "PK",
+   "name": "Pakistan",
+   "sources": 179,
+   "checked": "2026-11-30",
+   "repo": "https://github.com/Ghongha007/pakistan-osint",
+   "topics": [
+    "Companies, markets and tax",
+    "Sanctions, terrorist designations and FATF",
+    "Courts and law",
+    "Parliament, government and officials",
+    "Elections and political money",
+    "Procurement, budgets and aid"
+   ]
+  },
+  {
+   "iso": "PW",
+   "name": "Palau"
+  },
+  {
+   "iso": "PS",
+   "name": "Palestine"
+  },
+  {
+   "iso": "PA",
+   "name": "Panama"
+  },
+  {
+   "iso": "PG",
+   "name": "Papua New Guinea"
+  },
+  {
+   "iso": "PY",
+   "name": "Paraguay"
+  },
+  {
+   "iso": "PE",
+   "name": "Peru"
+  },
+  {
+   "iso": "PH",
+   "name": "Philippines"
+  },
+  {
+   "iso": "PN",
+   "name": "Pitcairn Islands"
+  },
+  {
+   "iso": "PL",
+   "name": "Poland"
+  },
+  {
+   "iso": "PT",
+   "name": "Portugal"
+  },
+  {
+   "iso": "PR",
+   "name": "Puerto Rico"
+  },
+  {
+   "iso": "QA",
+   "name": "Qatar"
+  },
+  {
+   "iso": "CG",
+   "name": "Republic of the Congo"
+  },
+  {
+   "iso": "RO",
+   "name": "Romania"
+  },
+  {
+   "iso": "RU",
+   "name": "Russia",
+   "sources": 167,
+   "checked": "2026-11-19",
+   "repo": "https://github.com/Ghongha007/russia-osint",
+   "topics": [
+    "Companies and money",
+    "Sanctions and export controls",
+    "Courts and law",
+    "Government, parliament and officials",
+    "Tenders and state spending",
+    "Land, property and environment"
+   ]
+  },
+  {
+   "iso": "RW",
+   "name": "Rwanda"
+  },
+  {
+   "iso": "BL",
+   "name": "Saint Barthélemy"
+  },
+  {
+   "iso": "SH",
+   "name": "Saint Helena, Ascension and Tristan da Cunha"
+  },
+  {
+   "iso": "KN",
+   "name": "Saint Kitts and Nevis"
+  },
+  {
+   "iso": "LC",
+   "name": "Saint Lucia"
+  },
+  {
+   "iso": "MF",
+   "name": "Saint Martin"
+  },
+  {
+   "iso": "PM",
+   "name": "Saint Pierre and Miquelon"
+  },
+  {
+   "iso": "VC",
+   "name": "Saint Vincent and the Grenadines"
+  },
+  {
+   "iso": "WS",
+   "name": "Samoa"
+  },
+  {
+   "iso": "SM",
+   "name": "San Marino"
+  },
+  {
+   "iso": "SA",
+   "name": "Saudi Arabia"
+  },
+  {
+   "iso": "SN",
+   "name": "Senegal"
+  },
+  {
+   "iso": "RS",
+   "name": "Serbia"
+  },
+  {
+   "iso": "SC",
+   "name": "Seychelles"
+  },
+  {
+   "iso": "SL",
+   "name": "Sierra Leone"
+  },
+  {
+   "iso": "SG",
+   "name": "Singapore"
+  },
+  {
+   "iso": "SX",
+   "name": "Sint Maarten"
+  },
+  {
+   "iso": "SK",
+   "name": "Slovakia"
+  },
+  {
+   "iso": "SI",
+   "name": "Slovenia"
+  },
+  {
+   "iso": "SB",
+   "name": "Solomon Islands"
+  },
+  {
+   "iso": "SO",
+   "name": "Somalia"
+  },
+  {
+   "iso": "ZA",
+   "name": "South Africa"
+  },
+  {
+   "iso": "GS",
+   "name": "South Georgia and the South Sandwich Islands"
+  },
+  {
+   "iso": "KR",
+   "name": "South Korea"
+  },
+  {
+   "iso": "SS",
+   "name": "South Sudan"
+  },
+  {
+   "iso": "ES",
+   "name": "Spain"
+  },
+  {
+   "iso": "LK",
+   "name": "Sri Lanka"
+  },
+  {
+   "iso": "SD",
+   "name": "Sudan"
+  },
+  {
+   "iso": "SR",
+   "name": "Suriname"
+  },
+  {
+   "iso": "SE",
+   "name": "Sweden"
+  },
+  {
+   "iso": "CH",
+   "name": "Switzerland"
+  },
+  {
+   "iso": "SY",
+   "name": "Syria"
+  },
+  {
+   "iso": "ST",
+   "name": "São Tomé and Príncipe"
+  },
+  {
+   "iso": "TW",
+   "name": "Taiwan"
+  },
+  {
+   "iso": "TJ",
+   "name": "Tajikistan"
+  },
+  {
+   "iso": "TZ",
+   "name": "Tanzania"
+  },
+  {
+   "iso": "TH",
+   "name": "Thailand"
+  },
+  {
+   "iso": "TL",
+   "name": "Timor-Leste"
+  },
+  {
+   "iso": "TG",
+   "name": "Togo"
+  },
+  {
+   "iso": "TO",
+   "name": "Tonga"
+  },
+  {
+   "iso": "TT",
+   "name": "Trinidad and Tobago"
+  },
+  {
+   "iso": "TN",
+   "name": "Tunisia"
+  },
+  {
+   "iso": "TM",
+   "name": "Turkmenistan"
+  },
+  {
+   "iso": "TC",
+   "name": "Turks and Caicos Islands"
+  },
+  {
+   "iso": "TV",
+   "name": "Tuvalu"
+  },
+  {
+   "iso": "TR",
+   "name": "Türkiye"
+  },
+  {
+   "iso": "UG",
+   "name": "Uganda"
+  },
+  {
+   "iso": "UA",
+   "name": "Ukraine",
+   "sources": 170,
+   "checked": "2026-11-23",
+   "repo": "https://github.com/Ghongha007/ukraine-osint",
+   "topics": [
+    "Companies, ownership and money",
+    "Public procurement and spending",
+    "Courts, law and legislation",
+    "Parliament, government and officials",
+    "Sanctions and Russia-linked entities",
+    "War damage, strikes and casualties"
+   ]
+  },
+  {
+   "iso": "AE",
+   "name": "United Arab Emirates"
+  },
+  {
+   "iso": "GB",
+   "name": "United Kingdom",
+   "sources": 186,
+   "checked": "2026-11-23",
+   "repo": "https://github.com/Ghongha007/uk-osint",
+   "topics": [
+    "Companies, charities and money",
+    "Political donations, lobbying and influence",
+    "Public spending, contracts and grants",
+    "Courts, tribunals and law",
+    "Parliament, government and officials",
+    "Sanctions and export controls"
+   ]
+  },
+  {
+   "iso": "US",
+   "name": "United States",
+   "sources": 180,
+   "checked": "2026-11-22",
+   "repo": "https://github.com/Ghongha007/usa-osint",
+   "topics": [
+    "Companies, nonprofits and money",
+    "Campaign finance, lobbying and foreign influence",
+    "Federal spending, contracts and grants",
+    "Courts and law",
+    "Congress, agencies and officials",
+    "Sanctions and export controls"
+   ]
+  },
+  {
+   "iso": "UM",
+   "name": "United States Minor Outlying Islands"
+  },
+  {
+   "iso": "VI",
+   "name": "United States Virgin Islands"
+  },
+  {
+   "iso": "UY",
+   "name": "Uruguay"
+  },
+  {
+   "iso": "UZ",
+   "name": "Uzbekistan"
+  },
+  {
+   "iso": "VU",
+   "name": "Vanuatu"
+  },
+  {
+   "iso": "VE",
+   "name": "Venezuela"
+  },
+  {
+   "iso": "VN",
+   "name": "Vietnam"
+  },
+  {
+   "iso": "WF",
+   "name": "Wallis and Futuna"
+  },
+  {
+   "iso": "EH",
+   "name": "Western Sahara"
+  },
+  {
+   "iso": "YE",
+   "name": "Yemen"
+  },
+  {
+   "iso": "ZM",
+   "name": "Zambia"
+  },
+  {
+   "iso": "ZW",
+   "name": "Zimbabwe"
+  },
+  {
+   "iso": "AX",
+   "name": "Åland"
+  }
+ ]
+}

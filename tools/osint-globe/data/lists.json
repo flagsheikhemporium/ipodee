@@ -1,0 +1,155 @@
+{
+ "updated": "2026-11-30",
+ "lists": [
+  {
+   "iso": "CN",
+   "name": "China",
+   "repo": "https://github.com/Ghongha007/china-osint",
+   "sources": 170,
+   "checked": "2026-11-19",
+   "topics": [
+    "Companies and money",
+    "Sanctions, export controls and entity lists",
+    "Courts and law",
+    "Government, Party and officials",
+    "Tenders and state procurement",
+    "Patents, papers and research"
+   ]
+  },
+  {
+   "iso": "IN",
+   "name": "India",
+   "repo": "https://github.com/Ghongha007/india-osint",
+   "sources": 179,
+   "checked": "2026-11-16",
+   "topics": [
+    "Companies and money",
+    "Courts and law",
+    "Parliament and government",
+    "Tenders and spending",
+    "Land, property and environment",
+    "Maps, satellite and geodata"
+   ]
+  },
+  {
+   "iso": "IR",
+   "name": "Iran",
+   "repo": "https://github.com/Ghongha007/iran-osint",
+   "sources": 174,
+   "checked": "2026-11-29",
+   "topics": [
+    "Companies and money",
+    "Sanctions and export controls",
+    "Oil, shipping and trade",
+    "Courts and law",
+    "Government, parliament and officials",
+    "Tenders and procurement"
+   ]
+  },
+  {
+   "iso": "JP",
+   "name": "Japan",
+   "repo": "https://github.com/Ghongha007/japan-osint",
+   "sources": 179,
+   "checked": "2026-11-30",
+   "topics": [
+    "Companies and money",
+    "Sanctions, export controls and economic security",
+    "Courts, law and information disclosure",
+    "Diet, government and officials",
+    "Political funds and elections",
+    "Procurement, budgets and aid"
+   ]
+  },
+  {
+   "iso": "KP",
+   "name": "North Korea",
+   "repo": "https://github.com/Ghongha007/north-korea-osint",
+   "sources": 173,
+   "checked": "2026-11-29",
+   "topics": [
+    "State media and its monitors",
+    "Leadership, government and law",
+    "UN sanctions and their monitors",
+    "National sanctions and enforcement",
+    "Ships, trade and money",
+    "Cyber operations and crypto theft"
+   ]
+  },
+  {
+   "iso": "PK",
+   "name": "Pakistan",
+   "repo": "https://github.com/Ghongha007/pakistan-osint",
+   "sources": 179,
+   "checked": "2026-11-30",
+   "topics": [
+    "Companies, markets and tax",
+    "Sanctions, terrorist designations and FATF",
+    "Courts and law",
+    "Parliament, government and officials",
+    "Elections and political money",
+    "Procurement, budgets and aid"
+   ]
+  },
+  {
+   "iso": "RU",
+   "name": "Russia",
+   "repo": "https://github.com/Ghongha007/russia-osint",
+   "sources": 167,
+   "checked": "2026-11-19",
+   "topics": [
+    "Companies and money",
+    "Sanctions and export controls",
+    "Courts and law",
+    "Government, parliament and officials",
+    "Tenders and state spending",
+    "Land, property and environment"
+   ]
+  },
+  {
+   "iso": "UA",
+   "name": "Ukraine",
+   "repo": "https://github.com/Ghongha007/ukraine-osint",
+   "sources": 170,
+   "checked": "2026-11-23",
+   "topics": [
+    "Companies, ownership and money",
+    "Public procurement and spending",
+    "Courts, law and legislation",
+    "Parliament, government and officials",
+    "Sanctions and Russia-linked entities",
+    "War damage, strikes and casualties"
+   ]
+  },
+  {
+   "iso": "GB",
+   "name": "United Kingdom",
+   "repo": "https://github.com/Ghongha007/uk-osint",
+   "sources": 186,
+   "checked": "2026-11-23",
+   "topics": [
+    "Companies, charities and money",
+    "Political donations, lobbying and influence",
+    "Public spending, contracts and grants",
+    "Courts, tribunals and law",
+    "Parliament, government and officials",
+    "Sanctions and export controls"
+   ]
+  },
+  {
+   "iso": "US",
+   "name": "United States",
+   "repo": "https://github.com/Ghongha007/usa-osint",
+   "sources": 180,
+   "checked": "2026-11-22",
+   "topics": [
+    "Companies, nonprofits and money",
+    "Campaign finance, lobbying and foreign influence",
+    "Federal spending, contracts and grants",
+    "Courts and law",
+    "Congress, agencies and officials",
+    "Sanctions and export controls"
+   ]
+  }
+ ]
+}

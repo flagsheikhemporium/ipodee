@@ -1,0 +1,84 @@
+<!-- 📡 Signals → https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>aircraft-shortlist: candidate types to compare</title>
+<meta name="description" content="Upload a photo of a military aircraft and get a shortlist of candidate types to compare, with reference photos and recognition notes. Runs in your browser; the photo is not uploaded.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">OSINT JOURNO · verification tool</p>
+    <h1>aircraft-shortlist</h1>
+    <p class="lede">Upload a photo of a military aircraft and get a <b>shortlist of candidate types to compare</b>, each
+      with a reference photo and the recognition features to check: wings, engines, fuselage and tail.</p>
+    <p class="warn"><b>This is not an identification.</b> It is an AI model's guess at which of <span id="ntypes">59</span>
+      types the photo looks most like. It is often wrong, especially between look-alikes and on small, distant or blurry
+      aircraft, and it always offers its closest matches even when the aircraft isn't one of the types it knows.
+      Confirm a type yourself from the features, and ideally from more than one photo and source.</p>
+    <p class="private"><b>Your photo stays on your computer.</b> The model runs in this browser tab. The page downloads
+      the model (about <span id="mb">100</span> MB, once) and its runtime, and never uploads your photo.</p>
+  </header>
+
+  <section class="grid">
+    <div class="panel">
+      <div class="row"><button class="primary" type="button" id="loadModel">Load the model (about 100 MB)</button></div>
+      <progress id="prog" max="1" value="0" hidden></progress>
+      <p id="status" class="status" role="status">Load the model to start. It is cached for next time where your browser allows.</p>
+      <label class="drop" id="drop">
+        <input type="file" id="file" accept="image/*" disabled>
+        <span class="drop-title">Choose a photo</span>
+        <span class="drop-sub">or drop it here · JPEG, PNG or WebP</span>
+      </label>
+      <p class="note">Tip: if the aircraft is small in the frame, <b>drag a box around it</b> on the photo, then press
+        <b>Suggest types</b> again. A tight crop helps a lot.</p>
+    </div>
+    <div class="panel">
+      <div id="stage" class="stage" hidden><canvas id="photo" aria-label="Your photo. Drag to select the aircraft."></canvas></div>
+      <div class="row">
+        <button type="button" class="primary" id="go" disabled>Suggest types</button>
+        <button type="button" id="resetCrop" disabled>Use the whole photo</button>
+      </div>
+      <p id="cropInfo" class="note"></p>
+    </div>
+  </section>
+
+  <section id="out" hidden aria-live="polite">
+    <h2>Candidates to compare</h2>
+    <p id="verdict" class="note"></p>
+    <ol id="cands" class="cands"></ol>
+    <details class="known"><summary>The <span class="ntypes2">59</span> types this tool knows</summary><p id="typelist"></p></details>
+  </section>
+
+  <section class="panel about">
+    <h2>How it works, and how well</h2>
+    <ul>
+      <li>An image model (Google's <a href="https://huggingface.co/google/siglip-base-patch16-224">SigLIP base</a>,
+        Apache-2.0; run with <a href="https://onnxruntime.ai/">ONNX Runtime Web</a>) turns your photo into numbers and
+        compares them with openly licensed reference photos of each type from Wikimedia Commons, plus each type's name.
+        The score is a similarity, not a probability.</li>
+      <li id="accuracy"></li>
+      <li>Recognition notes come from the US Army's <i>Visual Aircraft Recognition</i> (TC 3-01.80, May 2017; approved for
+        public release). The manual doesn't cover eight of the types (Su-34, Su-35, Su-57, J-20, Tejas, Bayraktar TB2,
+        Shahed-136, E-3), so they have no notes. Where the manual's text for a type repeats another entry, it is not
+        shown, and where its country of origin is wrong or incomplete, the correction is shown next to it.</li>
+      <li>Aircraft change: variants, modifications and markings differ between operators, and the manual is from 2017.</li>
+    </ul>
+  </section>
+
+  <footer>
+    Open source: <a href="https://github.com/Ghongha007/aircraft-shortlist">github.com/Ghongha007/aircraft-shortlist</a> (MIT).
+    Reference photos: Wikimedia Commons, credited under each photo; the full list of photos used is in
+    <a href="https://github.com/Ghongha007/aircraft-shortlist/blob/main/credits.json">credits.json</a>.
+    Made by <a href="https://huggingface.co/OSINT-JOURNO">OSINT JOURNO</a>.
+  </footer>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/ort.wasm.min.js"></script>
+<script src="data.js"></script>
+<script src="embed.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

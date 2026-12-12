@@ -1,0 +1,80 @@
+<!-- 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>photo-details: what a photo's metadata says, and a way to search for earlier copies</title>
+<meta name="description" content="See everything a photo file records about itself: camera, times, place, software, captions and credits. Then copy the picture to search for earlier copies. Runs in your browser; the photo is not uploaded.">
+<link rel="stylesheet" href="../_shared/tool.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">OSINT JOURNO · verification tool</p>
+    <h1>photo-details</h1>
+    <p class="lede">See everything a photo file records about itself: the <b>camera</b>, the <b>times</b>, the <b>place</b>, the <b>software</b> that saved it, and any <b>caption or credit</b>. Then search for <b>earlier copies</b> of the picture.</p>
+    <p class="warn"><b>Metadata is a claim, not a fact.</b> Every field can be wrong, edited or removed, and most social platforms strip it. A file with no metadata tells you nothing about the picture, either way.</p>
+    <p class="private"><b>Your photo stays on your computer.</b> It is read in this browser tab. It is only sent somewhere if you paste it into a search engine yourself.</p>
+  </header>
+
+  <div class="grid">
+    <section class="panel">
+      <label class="drop" id="drop">
+        <input type="file" id="file" accept="image/*">
+        <span class="drop-title">Choose a photo</span>
+        <span class="drop-sub">or drop it here · JPEG, PNG, WebP or TIFF</span>
+      </label>
+      <p id="status" class="status" role="status">Choose a photo to read.</p>
+      <div id="search" hidden>
+        <h2 class="mt">Search for earlier copies</h2>
+        <ol class="steps">
+          <li>Press <b>Copy the picture</b>.</li>
+          <li>Open a search engine below and paste (Ctrl+V) into its search box.</li>
+          <li>Try more than one: each has indexed different parts of the web.</li>
+        </ol>
+        <div class="row mt">
+          <button type="button" class="primary" id="copy">Copy the picture</button>
+          <button type="button" id="flip" aria-pressed="false">Mirror it</button>
+          <button type="button" id="save">Download PNG</button>
+        </div>
+        <ul class="engines">
+          <li><a href="https://lens.google.com/" target="_blank" rel="noopener noreferrer">Google Lens</a></li>
+          <li><a href="https://www.bing.com/images" target="_blank" rel="noopener noreferrer">Bing</a></li>
+          <li><a href="https://yandex.com/images/" target="_blank" rel="noopener noreferrer">Yandex</a></li>
+          <li><a href="https://tineye.com/" target="_blank" rel="noopener noreferrer">TinEye</a></li>
+        </ul>
+        <p class="note">Pasting the picture into a search engine sends it to that company. Reposts are often mirrored to dodge these searches: if nothing turns up, press <b>Mirror it</b> and search again.</p>
+      </div>
+    </section>
+    <section class="panel">
+      <div id="stage" class="stage" hidden><canvas id="photo" aria-label="The photo you chose"></canvas></div>
+      <p id="idle" class="note">The picture and its details appear here.</p>
+    </section>
+  </div>
+
+  <section id="out" hidden aria-live="polite">
+    <article class="card" id="facts"></article>
+    <div id="meta"></div>
+  </section>
+
+  <section class="panel about">
+    <h2>What it reads, and what it can't tell you</h2>
+    <ul>
+      <li>It reads Exif (camera, times, place), IPTC (caption and credit), XMP (software and editing history) and PNG text, from JPEG, PNG, WebP and TIFF files. HEIC and AVIF aren't read yet.</li>
+      <li>It shows what the file says. It doesn't examine the picture, so it can't tell you whether the picture was altered or generated. For what a file declares about AI, use <a href="../aitrace/index.html">AI traces</a>.</li>
+      <li>Messaging and social apps remove most metadata, so an empty result is normal for a downloaded picture.</li>
+      <li>A search engine finds copies it has indexed. Finding none doesn't mean the picture is new.</li>
+      <li>To test a claimed time against the shadows in the picture, use <a href="../photo-time-check/index.html">Photo time</a>.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Part of <a href="https://github.com/OSINT-JOURNO/gelert">Gelert</a> (MIT). Made by <a href="https://github.com/OSINT-JOURNO">OSINT JOURNO</a>.</p>
+  </footer>
+</main>
+<script src="../../core.js"></script>
+<script src="meta.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

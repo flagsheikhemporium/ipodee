@@ -1,0 +1,64 @@
+<!-- 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>extract: every indicator in a report, pulled out and defanged</title>
+<meta name="description" content="Paste a threat report, an advisory or a log and get every IP address, domain, link, file hash, CVE, ATT&amp;CK ID and AS number in it, defanged and ready to copy or download. Runs in your browser.">
+<link rel="stylesheet" href="../_shared/tool.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">OSINT JOURNO · verification tool</p>
+    <h1>extract</h1>
+    <p class="lede">Paste a report, an advisory or a log and get every indicator in it: <b>IP addresses</b>, <b>domains</b>, <b>links</b>, <b>email addresses</b>, <b>file hashes</b>, <b>CVEs</b>, <b>ATT&amp;CK IDs</b> and <b>AS numbers</b>. Each one comes out in its plain form and defanged, ready to copy or download. Defanged text such as <span class="mono">hxxps://example[.]com</span> is read as what it means.</p>
+    <p class="warn"><b>A list to check, not a finding.</b> It collects whatever matches a known format. A version number can pass for an IP address, a file name for a domain, and a report often names clean addresses beside bad ones. Read each item in its context before you block or publish anything.</p>
+    <p class="private"><b>Your text stays on your computer.</b> It is read in this browser tab and sent nowhere.</p>
+  </header>
+
+  <section class="panel">
+    <label class="field" for="text">Text to search</label>
+    <textarea id="text" spellcheck="false" placeholder="Paste a report, an advisory, an email's headers, a log…"></textarea>
+    <div class="row mt">
+      <button class="primary" type="button" id="go">Pull out the indicators</button>
+      <input type="file" id="file" aria-label="Or choose a text file" accept=".txt,.md,.csv,.log,.json,.html,.htm,.eml,.xml,.yaml,.yml,text/*">
+      <button type="button" id="example">Try an example</button>
+      <label class="check"><input type="checkbox" id="hosts" checked> Also list the host of each link</label>
+    </div>
+    <p id="status" class="status" role="status">Paste some text, or choose a text file.</p>
+  </section>
+
+  <section id="out" hidden aria-live="polite">
+    <div class="panel">
+      <p id="summary"></p>
+      <div class="row mt">
+        <button type="button" id="copyDef">Copy all, defanged</button>
+        <button type="button" id="copyPlain">Copy all, plain</button>
+        <button type="button" id="csv">Download CSV</button>
+        <button type="button" id="json">Download JSON</button>
+      </div>
+    </div>
+    <div id="results"></div>
+  </section>
+
+  <section class="panel about">
+    <h2>How it works, and what it misses</h2>
+    <ul>
+      <li>The text is split at spaces, quotes and brackets, and each piece is tested against the formats that <a href="../pivot/index.html">pivot</a> reads. A domain is only listed if it ends in a real top-level domain from the <span id="tldInfo">IANA list</span>.</li>
+      <li>It misses indicators that are split across lines, written in unusual ways, or inside images and attachments. PDF and Word files aren't read: paste their text.</li>
+      <li>It can't tell a bad address from a good one. Reports mention victims' domains, vendors' sites and example addresses too.</li>
+      <li>Email addresses are listed because they are in your text. This tool doesn't look anyone up.</li>
+      <li>Click an item to read it in pivot, which shows what it is and where it could be looked up.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Part of <a href="https://github.com/OSINT-JOURNO/gelert">Gelert</a> (MIT). Made by <a href="https://github.com/OSINT-JOURNO">OSINT JOURNO</a>.</p>
+  </footer>
+</main>
+<script src="../../core.js"></script>
+<script src="extract.js"></script>
+</body>
+</html>

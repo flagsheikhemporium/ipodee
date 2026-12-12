@@ -1,0 +1,114 @@
+<!-- free signals: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ship-spotter: find ships in satellite images</title>
+<meta name="description" content="Upload a high-resolution satellite image and get boxes around the ships, each with a shortlist of likely types to check. Runs in your browser; the image is not uploaded.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">OSINT JOURNO · verification tool</p>
+    <h1>ship-spotter</h1>
+    <p class="lede">Upload a <b>high-resolution satellite image</b> of a port or coast and get a box around each ship it
+      finds, with a <b>shortlist of likely types to check</b>: warship classes, carriers, tankers, cargo ships, ferries,
+      fishing boats and more (50 in all).</p>
+    <p class="warn"><b>This is a lead, not an identification.</b> It is an AI model's guess. It misses ships, especially
+      small ones, sometimes boxes things that aren't ships, and confuses look-alike classes. It only knows the 50 types
+      it was trained on. Confirm every ship yourself from its size, shape and deck layout, and from other sources such
+      as ship-tracking data and dated imagery.</p>
+    <p class="private"><b>Your image stays on your computer.</b> The model runs in this browser tab. The page downloads
+      the model (about 149 MB, once) and its runtime, and never uploads your image.</p>
+  </header>
+
+  <section class="grid">
+    <div class="panel">
+      <div class="row"><button class="primary" type="button" id="loadModel">Load the model (about 149 MB)</button></div>
+      <progress id="prog" max="1" value="0" hidden></progress>
+      <p id="status" class="status" role="status">Load the model to start. It is cached for next time where your browser allows.</p>
+      <label class="drop" id="drop">
+        <input type="file" id="file" accept="image/*" disabled>
+        <span class="drop-title">Choose a satellite image</span>
+        <span class="drop-sub">or drop it here · JPEG, PNG or WebP</span>
+      </label>
+      <div class="row"><button type="button" id="example">Try an example: Naval Station Norfolk, June 2025</button></div>
+      <p class="note">Example image: USDA National Agriculture Imagery Program (NAIP), public domain, via Microsoft Planetary Computer. This file is about 0.6 m per pixel (worked out from the known lengths of the destroyers and cruisers in it), and the example fills that in for you.</p>
+      <p class="note"><b>What works best:</b> sharp, top-down imagery at about <b>0.3 to 1 metre per pixel</b>, where a
+        ship is at least about 20 pixels long (for example a crop from Google Earth or a commercial satellite image).
+        Free 10-metre imagery such as Sentinel-2 is far too coarse. Large images are scanned in 930-pixel tiles, which
+        takes longer.</p>
+      <div class="controls">
+        <label>Show boxes above <output id="thrOut">40</output>% <input type="range" id="thr" min="10" max="90" step="5" value="40"></label>
+        <label><input type="checkbox" id="showDocks"> Show docks</label>
+      </div>
+      <div class="controls">
+        <label>Image resolution <input type="number" id="mpp" min="0.05" max="5" step="0.01" placeholder="e.g. 0.5" inputmode="decimal"> metres per pixel (optional, for ship lengths)</label>
+      </div>
+      <details class="note"><summary>Where do I find the resolution?</summary>
+        <p>Satellite providers and open-data pages state it, for example "0.3 m" or "50 cm". If you don't know it,
+          measure something of known length in the same image (a runway, a pier, or a ship you have already identified):
+          its length in metres divided by its length in pixels is the resolution. In Google Earth Pro, the ruler tool
+          gives a distance in metres. If you crop or resize the image, measure again on the image you upload.</p></details>
+    </div>
+    <div class="panel">
+      <div id="stage" class="stage" hidden><canvas id="photo" aria-label="Your image with boxes around the ships found"></canvas></div>
+      <div class="row"><button type="button" class="primary" id="go" disabled>Find ships</button></div>
+      <p id="info" class="note"></p>
+    </div>
+  </section>
+
+  <section id="out" hidden aria-live="polite">
+    <h2>Ships found</h2>
+    <p id="summary" class="note"></p>
+    <ol id="list" class="dets"></ol>
+    <div class="row exports">
+      <button type="button" id="dlPng">Download image with boxes (PNG)</button>
+      <button type="button" id="dlCsv">Download results (CSV)</button>
+      <button type="button" id="dlJson">Download results (JSON)</button>
+      <button type="button" id="cpMarks">Copy positions for osint-visuals</button>
+    </div>
+    <p class="note">Downloads include only the boxes shown above (your slider and dock settings). The image download is
+      at full size, with a line saying the boxes are an AI model's leads. Positions for
+      <a href="https://github.com/Ghongha007/osint-visuals">osint-visuals</a> are given as percentages across and down
+      the image, ready to paste into its graphics scripts (for example <code>--mark</code> in before-after).</p>
+    <p id="copied" class="status" role="status"></p>
+  </section>
+
+  <section class="panel about">
+    <h2>How it works, and how well</h2>
+    <ul>
+      <li>The model is <a href="https://huggingface.co/PekingU/rtdetr_r50vd">RT-DETR</a> (Apache-2.0), fine-tuned by OSINT
+        JOURNO on <a href="https://github.com/zzndream/ShipRSImageNet">ShipRSImageNet V1.1</a>, a research dataset of
+        3,435 labelled satellite images of ships, and run here with <a href="https://onnxruntime.ai/">ONNX Runtime Web</a>.</li>
+      <li id="accuracy"></li>
+      <li>Some of the 50 classes are catch-alls (Ship, Warship, Destroyer, Frigate, Landing, Auxiliary, Merchant, Aircraft
+        carrier) that the dataset's labellers used when they couldn't tell the exact type, so "destroyer, class unclear"
+        is a normal answer, not a weak one. "Dock" is infrastructure and is hidden unless you tick <i>Show docks</i>.</li>
+      <li>The percentage next to each type is the model's confidence score, not a measured probability of being right.</li>
+      <li>Ship lengths are rough: they come from the box size and the resolution you enter, so they are only as good as
+        both. Boxes are upright, so for a ship lying diagonally you get a range. Compare it with the published length of
+        a likely type before trusting either.</li>
+      <li>Known weak spots from testing: small tugboats are often labelled "hovercraft", and small boats in marinas are
+        mostly missed.</li>
+      <li>The training images are mostly ports and naval bases, so open sea, unusual angles, clouds and other sensors
+        (radar) will work worse.</li>
+    </ul>
+  </section>
+
+  <footer>
+    Code: <a href="https://github.com/Ghongha007/ship-spotter">github.com/Ghongha007/ship-spotter</a> (MIT). Model:
+    <a href="https://huggingface.co/Ghongha007/ship-spotter-rtdetr">Ghongha007/ship-spotter-rtdetr</a>
+    (CC BY-NC-SA 4.0, non-commercial). Training data: ShipRSImageNet (Zhang et al., 2021,
+    <a href="https://doi.org/10.1109/JSTARS.2021.3104230">IEEE JSTARS</a>), for academic, non-commercial use.
+    Made by <a href="https://huggingface.co/OSINT-JOURNO">OSINT JOURNO</a>.
+  </footer>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/ort.wasm.min.js"></script>
+<script src="labels.js"></script>
+<script src="detect.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

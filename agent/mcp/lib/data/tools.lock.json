@@ -1,0 +1,68 @@
+{
+ "aitrace": {
+  "commit": "files-681173ddea",
+  "date": "",
+  "modified": false,
+  "files": 6
+ },
+ "photo-time-check": {
+  "commit": "d046054",
+  "date": "2026-11-26",
+  "modified": false,
+  "files": 7
+ },
+ "aircraft-shortlist": {
+  "commit": "da8a8a3",
+  "date": "2026-11-26",
+  "modified": false,
+  "files": 7
+ },
+ "video-keyframes": {
+  "commit": "b14fe52",
+  "date": "2026-11-26",
+  "modified": false,
+  "files": 6
+ },
+ "ship-spotter": {
+  "commit": "b5ae70c",
+  "date": "2026-12-16",
+  "modified": false,
+  "files": 7
+ },
+ "plane-spotter": {
+  "commit": "6e3ef9b",
+  "date": "2026-12-16",
+  "modified": false,
+  "files": 7
+ },
+ "damage-spotter": {
+  "commit": "9ce85d2",
+  "date": "2026-12-16",
+  "modified": false,
+  "files": 13
+ },
+ "id-decoder": {
+  "commit": "389504d",
+  "date": "2026-11-26",
+  "modified": false,
+  "files": 4
+ },
+ "groundline": {
+  "commit": "files-44bdc2984b",
+  "date": "",
+  "modified": false,
+  "files": 6
+ },
+ "osint-globe": {
+  "commit": "61bf71a",
+  "date": "2026-11-30",
+  "modified": false,
+  "files": 15
+ },
+ "verify-mcp": {
+  "commit": "dcfdc63",
+  "date": "2026-11-26",
+  "modified": false,
+  "files": 3
+ }
+}
